@@ -1,0 +1,2601 @@
+[
+  {
+    "id": "login-party",
+    "group": "screens",
+    "category": "opening",
+    "title": "Party Game Login Screen",
+    "title_zh": "派对游戏登录页",
+    "tags": [
+      "party game",
+      "login screen",
+      "mascots",
+      "candy colors"
+    ],
+    "aspect_ratio": "16:9",
+    "doc": "prompts/opening.md#login-party"
+  },
+  {
+    "id": "login-enter-server",
+    "group": "screens",
+    "category": "opening",
+    "title": "Fantasy Login and Server Switch",
+    "title_zh": "Logo + 换服进入页",
+    "tags": [
+      "login screen",
+      "server selection",
+      "xianxia",
+      "cartoon",
+      "3d"
+    ],
+    "aspect_ratio": "16:9",
+    "doc": "prompts/opening.md#login-enter-server"
+  },
+  {
+    "id": "login-portrait-ink",
+    "group": "screens",
+    "category": "opening",
+    "title": "Ink Wash Wuxia Login Screen",
+    "title_zh": "竖屏国风登录页",
+    "tags": [
+      "portrait",
+      "login screen",
+      "wuxia",
+      "ink wash",
+      "calligraphy"
+    ],
+    "aspect_ratio": "9:16",
+    "doc": "prompts/opening.md#login-portrait-ink"
+  },
+  {
+    "id": "server-select",
+    "group": "screens",
+    "category": "opening",
+    "title": "Server Selection Dialog",
+    "title_zh": "选择服务器",
+    "tags": [
+      "server selection",
+      "dialog",
+      "xianxia",
+      "server status"
+    ],
+    "aspect_ratio": "16:9",
+    "doc": "prompts/opening.md#server-select"
+  },
+  {
+    "id": "face-custom",
+    "group": "screens",
+    "category": "opening",
+    "title": "Realistic Face Customization",
+    "title_zh": "写实捏脸",
+    "tags": [
+      "character creator",
+      "face presets",
+      "realistic",
+      "avatar editor"
+    ],
+    "aspect_ratio": "16:9",
+    "doc": "prompts/opening.md#face-custom"
+  },
+  {
+    "id": "class-select-chibi",
+    "group": "screens",
+    "category": "opening",
+    "title": "Chibi Character Class Selection",
+    "title_zh": "Q版创角选职业",
+    "tags": [
+      "character creation",
+      "class selection",
+      "chibi",
+      "xianxia",
+      "skill icons"
+    ],
+    "aspect_ratio": "16:9",
+    "doc": "prompts/opening.md#class-select-chibi"
+  },
+  {
+    "id": "outfit-select-party",
+    "group": "screens",
+    "category": "opening",
+    "title": "Party Game Costume Selection",
+    "title_zh": "派对游戏套装选择",
+    "tags": [
+      "party game",
+      "costume selection",
+      "mascots",
+      "character preview"
+    ],
+    "aspect_ratio": "16:9",
+    "doc": "prompts/opening.md#outfit-select-party"
+  },
+  {
+    "id": "announcement",
+    "group": "screens",
+    "category": "opening",
+    "title": "System Announcement Dialog",
+    "title_zh": "系统公告",
+    "tags": [
+      "announcement",
+      "dialog",
+      "event banner",
+      "chinese fantasy"
+    ],
+    "aspect_ratio": "16:9",
+    "doc": "prompts/opening.md#announcement"
+  },
+  {
+    "id": "loading-tip",
+    "group": "screens",
+    "category": "opening",
+    "title": "Illustrated Loading Screen With Gameplay Tip",
+    "title_zh": "加载页小贴士",
+    "tags": [
+      "loading screen",
+      "gameplay tip",
+      "progress bar",
+      "fantasy illustration"
+    ],
+    "aspect_ratio": "16:9",
+    "doc": "prompts/opening.md#loading-tip"
+  },
+  {
+    "id": "chapter-title",
+    "group": "screens",
+    "category": "opening",
+    "title": "Ink Wash Chapter Title Card",
+    "title_zh": "章节标题过场",
+    "tags": [
+      "chapter title",
+      "transition",
+      "ink wash",
+      "calligraphy",
+      "battlefield"
+    ],
+    "aspect_ratio": "16:9",
+    "doc": "prompts/opening.md#chapter-title"
+  },
+  {
+    "id": "lobby-hero-shooter",
+    "group": "screens",
+    "category": "lobby",
+    "title": "Hero Shooter Lobby",
+    "title_zh": "英雄射击大厅",
+    "tags": [
+      "hero shooter",
+      "pc lobby",
+      "team lineup",
+      "event cards"
+    ],
+    "aspect_ratio": "16:9",
+    "doc": "prompts/lobby.md#lobby-hero-shooter"
+  },
+  {
+    "id": "lobby-party-open",
+    "group": "screens",
+    "category": "lobby",
+    "title": "Open Plaza Party Game Lobby",
+    "title_zh": "派对游戏开放大厅",
+    "tags": [
+      "party game",
+      "open lobby",
+      "3d plaza",
+      "virtual joystick",
+      "daily quests"
+    ],
+    "aspect_ratio": "16:9",
+    "doc": "prompts/lobby.md#lobby-party-open"
+  },
+  {
+    "id": "lobby-trendy-portrait",
+    "group": "screens",
+    "category": "lobby",
+    "title": "Street Style Portrait Home Screen",
+    "title_zh": "潮流竖屏主界面",
+    "tags": [
+      "portrait",
+      "home screen",
+      "street style",
+      "graffiti",
+      "album cover"
+    ],
+    "aspect_ratio": "9:16",
+    "doc": "prompts/lobby.md#lobby-trendy-portrait"
+  },
+  {
+    "id": "lobby-casual-home",
+    "group": "screens",
+    "category": "lobby",
+    "title": "Casual Match-3 Castle Home Screen",
+    "title_zh": "三消休闲主界面",
+    "tags": [
+      "match three",
+      "casual game",
+      "portrait",
+      "castle",
+      "level selector"
+    ],
+    "aspect_ratio": "9:16",
+    "doc": "prompts/lobby.md#lobby-casual-home"
+  },
+  {
+    "id": "lobby-airship-hub",
+    "group": "screens",
+    "category": "lobby",
+    "title": "Steampunk Airship Hub",
+    "title_zh": "场景化主城",
+    "tags": [
+      "steampunk",
+      "airship",
+      "interactive hub",
+      "chibi",
+      "game lobby"
+    ],
+    "aspect_ratio": "16:9",
+    "doc": "prompts/lobby.md#lobby-airship-hub"
+  },
+  {
+    "id": "lobby-xianxia-scroll",
+    "group": "screens",
+    "category": "lobby",
+    "title": "Xianxia Mountain City Hub",
+    "title_zh": "竖屏仙侠山海主城",
+    "tags": [
+      "xianxia",
+      "portrait",
+      "city hub",
+      "cloudscape",
+      "calligraphy"
+    ],
+    "aspect_ratio": "9:16",
+    "doc": "prompts/lobby.md#lobby-xianxia-scroll"
+  },
+  {
+    "id": "mini-zombie-lobby",
+    "group": "screens",
+    "category": "lobby",
+    "title": "Post-Apocalyptic Mini-Game Level Lobby",
+    "title_zh": "小游戏关卡大厅",
+    "tags": [
+      "mini game",
+      "portrait",
+      "post apocalypse",
+      "level selection",
+      "diorama"
+    ],
+    "aspect_ratio": "9:16",
+    "doc": "prompts/lobby.md#mini-zombie-lobby"
+  },
+  {
+    "id": "mini-xiuxian-idle",
+    "group": "screens",
+    "category": "lobby",
+    "title": "Idle Cultivation Mini-Game Home Screen",
+    "title_zh": "小游戏修仙挂机主界面",
+    "tags": [
+      "idle game",
+      "cultivation",
+      "portrait",
+      "ink wash",
+      "equipment grid"
+    ],
+    "aspect_ratio": "9:16",
+    "doc": "prompts/lobby.md#mini-xiuxian-idle"
+  },
+  {
+    "id": "mini-mushroom-idle",
+    "group": "screens",
+    "category": "lobby",
+    "title": "Idle Mushroom Battle Home Screen",
+    "title_zh": "小游戏放置战斗主界面",
+    "tags": [
+      "idle game",
+      "portrait",
+      "mushroom hero",
+      "inventory grid",
+      "mini game"
+    ],
+    "aspect_ratio": "9:16",
+    "doc": "prompts/lobby.md#mini-mushroom-idle"
+  },
+  {
+    "id": "mode-select",
+    "group": "screens",
+    "category": "lobby",
+    "title": "Party Game Mode Selection",
+    "title_zh": "玩法选择",
+    "tags": [
+      "party game",
+      "mode selection",
+      "mode cards",
+      "ranked play",
+      "casual play"
+    ],
+    "aspect_ratio": "16:9",
+    "doc": "prompts/lobby.md#mode-select"
+  },
+  {
+    "id": "hero-select-ring",
+    "group": "screens",
+    "category": "battle",
+    "title": "Hero Selection Wheel",
+    "title_zh": "英雄选择",
+    "tags": [
+      "hero shooter",
+      "character selection",
+      "portrait wheel",
+      "neon city",
+      "pc game"
+    ],
+    "aspect_ratio": "16:9",
+    "doc": "prompts/battle.md#hero-select-ring"
+  },
+  {
+    "id": "iso-tactical-pc",
+    "group": "screens",
+    "category": "battle",
+    "title": "Top-Down Tactical Shooter HUD",
+    "title_zh": "俯视角战术射击",
+    "tags": [
+      "top down",
+      "sci fi",
+      "tactical shooter",
+      "skill bar",
+      "radar"
+    ],
+    "aspect_ratio": "16:9",
+    "doc": "prompts/battle.md#iso-tactical-pc"
+  },
+  {
+    "id": "slg-army-battle",
+    "group": "screens",
+    "category": "battle",
+    "title": "Strategy Game Army Clash",
+    "title_zh": "SLG 军团对战",
+    "tags": [
+      "strategy game",
+      "army battle",
+      "mobile game",
+      "top down",
+      "commander cards"
+    ],
+    "aspect_ratio": "16:9",
+    "doc": "prompts/battle.md#slg-army-battle"
+  },
+  {
+    "id": "grid-srpg",
+    "group": "screens",
+    "category": "battle",
+    "title": "Grid-Based Tactical RPG Battle",
+    "title_zh": "格子战棋战斗",
+    "tags": [
+      "tactical rpg",
+      "grid battle",
+      "three kingdoms",
+      "chibi",
+      "movement range"
+    ],
+    "aspect_ratio": "16:9",
+    "doc": "prompts/battle.md#grid-srpg"
+  },
+  {
+    "id": "match3-pvp",
+    "group": "screens",
+    "category": "battle",
+    "title": "Match-3 PvP Duel",
+    "title_zh": "三消对战",
+    "tags": [
+      "match three",
+      "pvp",
+      "gem board",
+      "portrait",
+      "turn indicator"
+    ],
+    "aspect_ratio": "9:16",
+    "doc": "prompts/battle.md#match3-pvp"
+  },
+  {
+    "id": "side-turn-battle",
+    "group": "screens",
+    "category": "battle",
+    "title": "Side-View Turn-Based RPG Battle",
+    "title_zh": "横版回合战斗",
+    "tags": [
+      "turn based",
+      "rpg",
+      "side view",
+      "chibi",
+      "healing numbers"
+    ],
+    "aspect_ratio": "16:9",
+    "doc": "prompts/battle.md#side-turn-battle"
+  },
+  {
+    "id": "mini-zombie-battle",
+    "group": "screens",
+    "category": "battle",
+    "title": "Portrait Zombie Defense Battle",
+    "title_zh": "小游戏竖屏防线射击",
+    "tags": [
+      "portrait",
+      "zombie horde",
+      "defense game",
+      "top down",
+      "mini game"
+    ],
+    "aspect_ratio": "9:16",
+    "doc": "prompts/battle.md#mini-zombie-battle"
+  },
+  {
+    "id": "mini-roguelike-skill",
+    "group": "screens",
+    "category": "battle",
+    "title": "Roguelike Skill Choice Cards",
+    "title_zh": "肉鸽三选一技能",
+    "tags": [
+      "roguelike",
+      "skill selection",
+      "three choices",
+      "portrait",
+      "mini game",
+      "roguelite",
+      "level up",
+      "升级弹窗",
+      "技能三选一",
+      "肉鸽升级",
+      "三选一",
+      "升级选卡"
+    ],
+    "aspect_ratio": "9:16",
+    "doc": "prompts/battle.md#mini-roguelike-skill"
+  },
+  {
+    "id": "enemy-turn-banner",
+    "group": "screens",
+    "category": "battle",
+    "title": "Enemy Turn Sword Emblem",
+    "title_zh": "回合切换提示",
+    "tags": [
+      "turn change",
+      "tactical rpg",
+      "sword emblem",
+      "combat overlay"
+    ],
+    "aspect_ratio": "16:9",
+    "doc": "prompts/battle.md#enemy-turn-banner"
+  },
+  {
+    "id": "boss-warning-tape",
+    "group": "screens",
+    "category": "battle",
+    "title": "Boss Warning Tape Banner",
+    "title_zh": "强敌来袭警告",
+    "tags": [
+      "boss warning",
+      "caution tape",
+      "battle hud",
+      "comic style"
+    ],
+    "aspect_ratio": "16:9",
+    "doc": "prompts/battle.md#boss-warning-tape"
+  },
+  {
+    "id": "victory-lineup",
+    "group": "screens",
+    "category": "result",
+    "title": "Six-Hero Victory Lineup",
+    "title_zh": "胜利全队站位",
+    "tags": [
+      "victory screen",
+      "hero shooter",
+      "team lineup",
+      "commendations",
+      "pc game"
+    ],
+    "aspect_ratio": "16:9",
+    "doc": "prompts/result.md#victory-lineup"
+  },
+  {
+    "id": "victory-fan",
+    "group": "screens",
+    "category": "result",
+    "title": "Folding Fan Victory Screen",
+    "title_zh": "折扇胜利结算",
+    "tags": [
+      "victory screen",
+      "folding fan",
+      "chinese fantasy",
+      "loot rewards",
+      "ink wash"
+    ],
+    "aspect_ratio": "16:9",
+    "doc": "prompts/result.md#victory-fan"
+  },
+  {
+    "id": "team-mvp-result",
+    "group": "screens",
+    "category": "result",
+    "title": "Squad Ranking and MVP Results",
+    "title_zh": "小队排名结算",
+    "tags": [
+      "squad results",
+      "mvp",
+      "team ranking",
+      "survival shooter",
+      "realistic"
+    ],
+    "aspect_ratio": "16:9",
+    "doc": "prompts/result.md#team-mvp-result"
+  },
+  {
+    "id": "victory-scroll",
+    "group": "screens",
+    "category": "result",
+    "title": "Victory Reward Scroll",
+    "title_zh": "卷轴式胜利",
+    "tags": [
+      "victory screen",
+      "card game",
+      "reward scroll",
+      "anime",
+      "chinese fantasy"
+    ],
+    "aspect_ratio": "16:9",
+    "doc": "prompts/result.md#victory-scroll"
+  },
+  {
+    "id": "mini-challenge-success",
+    "group": "screens",
+    "category": "result",
+    "title": "Mini-Game Challenge Results",
+    "title_zh": "小游戏挑战成功",
+    "tags": [
+      "stage clear",
+      "portrait",
+      "rewards",
+      "damage breakdown",
+      "mini game"
+    ],
+    "aspect_ratio": "9:16",
+    "doc": "prompts/result.md#mini-challenge-success"
+  },
+  {
+    "id": "rank-up-badge",
+    "group": "screens",
+    "category": "result",
+    "title": "Silver Rank Promotion Badge",
+    "title_zh": "段位晋升",
+    "tags": [
+      "rank up",
+      "silver badge",
+      "shield emblem",
+      "promotion screen"
+    ],
+    "aspect_ratio": "16:9",
+    "doc": "prompts/result.md#rank-up-badge"
+  },
+  {
+    "id": "vs-duel",
+    "group": "screens",
+    "category": "result",
+    "title": "Arena Duel Intro",
+    "title_zh": "竞技场对决",
+    "tags": [
+      "versus screen",
+      "duel",
+      "arena",
+      "team portraits",
+      "cartoon"
+    ],
+    "aspect_ratio": "16:9",
+    "doc": "prompts/result.md#vs-duel"
+  },
+  {
+    "id": "match-found",
+    "group": "screens",
+    "category": "result",
+    "title": "Match Found Lobby Overlay",
+    "title_zh": "匹配成功",
+    "tags": [
+      "matchmaking",
+      "hero shooter",
+      "mech",
+      "team slots",
+      "pc lobby"
+    ],
+    "aspect_ratio": "16:9",
+    "doc": "prompts/result.md#match-found"
+  },
+  {
+    "id": "battle-stats",
+    "group": "screens",
+    "category": "result",
+    "title": "Two-Team Battle Statistics",
+    "title_zh": "战斗统计",
+    "tags": [
+      "battle stats",
+      "damage bars",
+      "team comparison",
+      "chinese fantasy"
+    ],
+    "aspect_ratio": "16:9",
+    "doc": "prompts/result.md#battle-stats"
+  },
+  {
+    "id": "level-up-wings",
+    "group": "screens",
+    "category": "result",
+    "title": "Winged Level-Up Stat Comparison",
+    "title_zh": "升级属性提升",
+    "tags": [
+      "level up",
+      "stat comparison",
+      "glowing wings",
+      "reward popup"
+    ],
+    "aspect_ratio": "16:9",
+    "doc": "prompts/result.md#level-up-wings"
+  },
+  {
+    "id": "hero-detail-ssr",
+    "group": "screens",
+    "category": "growth",
+    "title": "SSR Character Profile",
+    "title_zh": "SSR 角色详情",
+    "tags": [
+      "character profile",
+      "hero stats",
+      "star upgrade",
+      "mushroom mage",
+      "companion skills"
+    ],
+    "aspect_ratio": "16:9",
+    "doc": "prompts/growth.md#hero-detail-ssr"
+  },
+  {
+    "id": "hero-roster-pc",
+    "group": "screens",
+    "category": "growth",
+    "title": "Hero Roster Grid",
+    "title_zh": "英雄图鉴网格",
+    "tags": [
+      "hero shooter",
+      "roster",
+      "character select",
+      "role filter",
+      "desktop ui"
+    ],
+    "aspect_ratio": "16:9",
+    "doc": "prompts/growth.md#hero-roster-pc"
+  },
+  {
+    "id": "general-gallery",
+    "group": "screens",
+    "category": "growth",
+    "title": "Three Kingdoms General Gallery",
+    "title_zh": "武将竖卡长廊",
+    "tags": [
+      "three kingdoms",
+      "character roster",
+      "portrait cards",
+      "chinese calligraphy"
+    ],
+    "aspect_ratio": "16:9",
+    "doc": "prompts/growth.md#general-gallery"
+  },
+  {
+    "id": "hero-upgrade-portrait",
+    "group": "screens",
+    "category": "growth",
+    "title": "Companion Level Up",
+    "title_zh": "竖屏伙伴升级",
+    "tags": [
+      "companion upgrade",
+      "portrait ui",
+      "fox mage",
+      "stats",
+      "level up"
+    ],
+    "aspect_ratio": "9:16",
+    "doc": "prompts/growth.md#hero-upgrade-portrait"
+  },
+  {
+    "id": "skill-book",
+    "group": "screens",
+    "category": "growth",
+    "title": "Squad Skill Details",
+    "title_zh": "阵容技能详情",
+    "tags": [
+      "squad",
+      "skill book",
+      "character stats",
+      "card rpg",
+      "shoji"
+    ],
+    "aspect_ratio": "16:9",
+    "doc": "prompts/growth.md#skill-book"
+  },
+  {
+    "id": "ability-tree",
+    "group": "screens",
+    "category": "growth",
+    "title": "Ability Tree",
+    "title_zh": "能力之树",
+    "tags": [
+      "skill tree",
+      "ability nodes",
+      "experience",
+      "action adventure",
+      "side scroller"
+    ],
+    "aspect_ratio": "16:9",
+    "doc": "prompts/growth.md#ability-tree"
+  },
+  {
+    "id": "outfit-wardrobe",
+    "group": "screens",
+    "category": "growth",
+    "title": "Character Outfit Wardrobe",
+    "title_zh": "时装换装",
+    "tags": [
+      "wardrobe",
+      "skins",
+      "cosmetics",
+      "character customization",
+      "chinese fantasy"
+    ],
+    "aspect_ratio": "16:9",
+    "doc": "prompts/growth.md#outfit-wardrobe"
+  },
+  {
+    "id": "pet-collection",
+    "group": "screens",
+    "category": "growth",
+    "title": "Spirit Beast Collection",
+    "title_zh": "灵兽收集格",
+    "tags": [
+      "pet collection",
+      "bestiary",
+      "portrait ui",
+      "simulation",
+      "ink wash"
+    ],
+    "aspect_ratio": "9:16",
+    "doc": "prompts/growth.md#pet-collection"
+  },
+  {
+    "id": "formation-order",
+    "group": "screens",
+    "category": "growth",
+    "title": "Squad Turn Order",
+    "title_zh": "行动顺序编队",
+    "tags": [
+      "turn order",
+      "formation",
+      "auto battle",
+      "three kingdoms",
+      "tactical rpg"
+    ],
+    "aspect_ratio": "16:9",
+    "doc": "prompts/growth.md#formation-order"
+  },
+  {
+    "id": "general-codex",
+    "group": "screens",
+    "category": "growth",
+    "title": "Famous Generals Codex",
+    "title_zh": "名将谱图鉴",
+    "tags": [
+      "codex",
+      "three kingdoms",
+      "collection",
+      "folding album",
+      "ink painting"
+    ],
+    "aspect_ratio": "16:9",
+    "doc": "prompts/growth.md#general-codex"
+  },
+  {
+    "id": "inventory-popup",
+    "group": "screens",
+    "category": "items",
+    "title": "Inventory Popup",
+    "title_zh": "背包弹窗",
+    "tags": [
+      "inventory",
+      "item grid",
+      "quantity selector",
+      "strategy game"
+    ],
+    "aspect_ratio": "16:9",
+    "doc": "prompts/items.md#inventory-popup"
+  },
+  {
+    "id": "inventory-scroll",
+    "group": "screens",
+    "category": "items",
+    "title": "Paper Inventory Panel",
+    "title_zh": "国风背包",
+    "tags": [
+      "inventory",
+      "consumables",
+      "item slots",
+      "card rpg",
+      "wooden ui"
+    ],
+    "aspect_ratio": "16:9",
+    "doc": "prompts/items.md#inventory-scroll"
+  },
+  {
+    "id": "storage-transfer",
+    "group": "screens",
+    "category": "items",
+    "title": "Storage Locker Transfer",
+    "title_zh": "储物柜存取",
+    "tags": [
+      "storage",
+      "inventory transfer",
+      "survival game",
+      "item filter"
+    ],
+    "aspect_ratio": "16:9",
+    "doc": "prompts/items.md#storage-transfer"
+  },
+  {
+    "id": "crystal-breakthrough",
+    "group": "screens",
+    "category": "items",
+    "title": "Spirit Ring Breakthrough",
+    "title_zh": "水晶球突破",
+    "tags": [
+      "crystal orb",
+      "breakthrough",
+      "stat upgrade",
+      "spirit beast",
+      "card rpg"
+    ],
+    "aspect_ratio": "16:9",
+    "doc": "prompts/items.md#crystal-breakthrough"
+  },
+  {
+    "id": "dragon-forge",
+    "group": "screens",
+    "category": "items",
+    "title": "Dragon Altar Fusion",
+    "title_zh": "炼妖祭坛",
+    "tags": [
+      "fusion",
+      "crafting",
+      "dragon altar",
+      "rarity",
+      "chibi"
+    ],
+    "aspect_ratio": "16:9",
+    "doc": "prompts/items.md#dragon-forge"
+  },
+  {
+    "id": "merge-book",
+    "group": "screens",
+    "category": "items",
+    "title": "Dragon Merge Book",
+    "title_zh": "合成图鉴书",
+    "tags": [
+      "merge game",
+      "dragon eggs",
+      "evolution",
+      "collection book",
+      "casual game"
+    ],
+    "aspect_ratio": "16:9",
+    "doc": "prompts/items.md#merge-book"
+  },
+  {
+    "id": "vip-daily-chests",
+    "group": "screens",
+    "category": "items",
+    "title": "Daily VIP Reward Chests",
+    "title_zh": "每日礼包宝箱",
+    "tags": [
+      "daily rewards",
+      "vip",
+      "loot chest",
+      "claim rewards",
+      "benefits"
+    ],
+    "aspect_ratio": "16:9",
+    "doc": "prompts/items.md#vip-daily-chests"
+  },
+  {
+    "id": "merchant-shop",
+    "group": "screens",
+    "category": "items",
+    "title": "Merchant Exchange Shop",
+    "title_zh": "商人兑换铺",
+    "tags": [
+      "merchant",
+      "exchange shop",
+      "item prices",
+      "fantasy",
+      "card game"
+    ],
+    "aspect_ratio": "16:9",
+    "doc": "prompts/items.md#merchant-shop"
+  },
+  {
+    "id": "avatar-picker",
+    "group": "screens",
+    "category": "items",
+    "title": "Avatar and Frame Picker",
+    "title_zh": "头像与头像框",
+    "tags": [
+      "avatar",
+      "profile",
+      "portrait frame",
+      "customization",
+      "casual game"
+    ],
+    "aspect_ratio": "16:9",
+    "doc": "prompts/items.md#avatar-picker"
+  },
+  {
+    "id": "item-cards",
+    "group": "screens",
+    "category": "items",
+    "title": "Item Description Cards",
+    "title_zh": "道具说明卡列表",
+    "tags": [
+      "item list",
+      "inventory",
+      "description cards",
+      "chinese fantasy",
+      "cloud motif"
+    ],
+    "aspect_ratio": "16:9",
+    "doc": "prompts/items.md#item-cards"
+  },
+  {
+    "id": "shop-grid",
+    "group": "screens",
+    "category": "shop",
+    "title": "Tabbed Shop Grid",
+    "title_zh": "分页商店",
+    "tags": [
+      "shop",
+      "store tabs",
+      "pricing",
+      "refresh timer",
+      "strategy game"
+    ],
+    "aspect_ratio": "16:9",
+    "doc": "prompts/shop.md#shop-grid"
+  },
+  {
+    "id": "shop-pavilion",
+    "group": "screens",
+    "category": "shop",
+    "title": "Palace Shop",
+    "title_zh": "国风商店",
+    "tags": [
+      "shop",
+      "scroll panel",
+      "product grid",
+      "chinese fantasy",
+      "daily limit"
+    ],
+    "aspect_ratio": "16:9",
+    "doc": "prompts/shop.md#shop-pavilion"
+  },
+  {
+    "id": "gacha-generals",
+    "group": "screens",
+    "category": "shop",
+    "title": "General Recruitment",
+    "title_zh": "武将招募",
+    "tags": [
+      "gacha",
+      "recruitment",
+      "summoning",
+      "character banner",
+      "chinese fantasy"
+    ],
+    "aspect_ratio": "16:9",
+    "doc": "prompts/shop.md#gacha-generals"
+  },
+  {
+    "id": "gacha-ten-results",
+    "group": "screens",
+    "category": "shop",
+    "title": "Ten-Pull Results",
+    "title_zh": "十连结果",
+    "tags": [
+      "gacha",
+      "ten pull",
+      "character grid",
+      "rarity",
+      "rewards",
+      "sci-fi"
+    ],
+    "aspect_ratio": "16:9",
+    "doc": "prompts/shop.md#gacha-ten-results"
+  },
+  {
+    "id": "limited-banner",
+    "group": "screens",
+    "category": "shop",
+    "title": "Limited-Time Recruitment",
+    "title_zh": "限时招募活动",
+    "tags": [
+      "limited event",
+      "recruitment",
+      "gacha banner",
+      "character lineup",
+      "countdown"
+    ],
+    "aspect_ratio": "16:9",
+    "doc": "prompts/shop.md#limited-banner"
+  },
+  {
+    "id": "capture-gacha",
+    "group": "screens",
+    "category": "shop",
+    "title": "Insect Capture Draw",
+    "title_zh": "捕捉抽取",
+    "tags": [
+      "insect collection",
+      "gacha",
+      "creature capture",
+      "free draw",
+      "countdown"
+    ],
+    "aspect_ratio": "16:9",
+    "doc": "prompts/shop.md#capture-gacha"
+  },
+  {
+    "id": "value-gift",
+    "group": "screens",
+    "category": "shop",
+    "title": "Cumulative Top-Up Rewards",
+    "title_zh": "累充超值赠礼",
+    "tags": [
+      "top up",
+      "reward tiers",
+      "event popup",
+      "card rpg",
+      "tengu"
+    ],
+    "aspect_ratio": "16:9",
+    "doc": "prompts/shop.md#value-gift"
+  },
+  {
+    "id": "battle-pass-grid",
+    "group": "screens",
+    "category": "shop",
+    "title": "Battle Pass Reward Grid",
+    "title_zh": "通行证奖励表",
+    "tags": [
+      "battle pass",
+      "reward track",
+      "season pass",
+      "progress bar",
+      "sci-fi"
+    ],
+    "aspect_ratio": "16:9",
+    "doc": "prompts/shop.md#battle-pass-grid"
+  },
+  {
+    "id": "first-recharge",
+    "group": "screens",
+    "category": "shop",
+    "title": "First Top-Up Offer",
+    "title_zh": "首充限定",
+    "tags": [
+      "first purchase",
+      "top up",
+      "reward popup",
+      "lucky cat",
+      "card rpg"
+    ],
+    "aspect_ratio": "16:9",
+    "doc": "prompts/shop.md#first-recharge"
+  },
+  {
+    "id": "one-yuan-pack",
+    "group": "screens",
+    "category": "shop",
+    "title": "One-Yuan Purchase Pack",
+    "title_zh": "一元直购礼包",
+    "tags": [
+      "football manager",
+      "soccer",
+      "direct purchase",
+      "offer popup",
+      "player ratings"
+    ],
+    "aspect_ratio": "16:9",
+    "doc": "prompts/shop.md#one-yuan-pack"
+  },
+  {
+    "id": "reward-ribbon",
+    "group": "screens",
+    "category": "reward",
+    "title": "Reward Reveal Banner",
+    "title_zh": "恭喜获得横幅",
+    "tags": [
+      "loot reveal",
+      "reward overlay",
+      "party game",
+      "wish results"
+    ],
+    "aspect_ratio": "16:9",
+    "doc": "prompts/reward.md#reward-ribbon"
+  },
+  {
+    "id": "general-obtained",
+    "group": "screens",
+    "category": "reward",
+    "title": "New General Reveal",
+    "title_zh": "获得名将演出",
+    "tags": [
+      "character reveal",
+      "three kingdoms",
+      "cinematic portrait",
+      "recruitment"
+    ],
+    "aspect_ratio": "16:9",
+    "doc": "prompts/reward.md#general-obtained"
+  },
+  {
+    "id": "thirty-day-goal",
+    "group": "screens",
+    "category": "reward",
+    "title": "30-Day Milestones",
+    "title_zh": "30 天目标",
+    "tags": [
+      "event milestones",
+      "objectives",
+      "progress track",
+      "reward cards",
+      "chinese fantasy"
+    ],
+    "aspect_ratio": "16:9",
+    "doc": "prompts/reward.md#thirty-day-goal"
+  },
+  {
+    "id": "sign-in-portrait",
+    "group": "screens",
+    "category": "reward",
+    "title": "Seven-Day Login Board",
+    "title_zh": "竖屏七日签到",
+    "tags": [
+      "daily login",
+      "portrait ui",
+      "check in",
+      "seven day rewards",
+      "adventure game"
+    ],
+    "aspect_ratio": "9:16",
+    "doc": "prompts/reward.md#sign-in-portrait"
+  },
+  {
+    "id": "task-list",
+    "group": "screens",
+    "category": "reward",
+    "title": "Quest List Popup",
+    "title_zh": "任务列表弹窗",
+    "tags": [
+      "quest log",
+      "daily missions",
+      "task rewards",
+      "refresh timer",
+      "strategy game"
+    ],
+    "aspect_ratio": "16:9",
+    "doc": "prompts/reward.md#task-list"
+  },
+  {
+    "id": "growth-task",
+    "group": "screens",
+    "category": "reward",
+    "title": "Hero Unlock Missions",
+    "title_zh": "成长任务送神将",
+    "tags": [
+      "progression quests",
+      "hero unlock",
+      "seven day event",
+      "reward milestones",
+      "three kingdoms"
+    ],
+    "aspect_ratio": "16:9",
+    "doc": "prompts/reward.md#growth-task"
+  },
+  {
+    "id": "leaderboard-podium",
+    "group": "screens",
+    "category": "reward",
+    "title": "Leaderboard Podiums",
+    "title_zh": "排行榜三甲",
+    "tags": [
+      "rankings",
+      "leaderboard",
+      "podium",
+      "player stats",
+      "guilds"
+    ],
+    "aspect_ratio": "16:9",
+    "doc": "prompts/reward.md#leaderboard-podium"
+  },
+  {
+    "id": "lucky-wheel",
+    "group": "screens",
+    "category": "reward",
+    "title": "Lucky Prize Wheel",
+    "title_zh": "欢乐转盘",
+    "tags": [
+      "prize wheel",
+      "spin",
+      "party game",
+      "free draw",
+      "rewards"
+    ],
+    "aspect_ratio": "16:9",
+    "doc": "prompts/reward.md#lucky-wheel"
+  },
+  {
+    "id": "event-banner-wish",
+    "group": "screens",
+    "category": "reward",
+    "title": "Festival Wish Event",
+    "title_zh": "节日祈愿活动",
+    "tags": [
+      "festival event",
+      "wish banner",
+      "party game",
+      "gacha",
+      "mascots"
+    ],
+    "aspect_ratio": "16:9",
+    "doc": "prompts/reward.md#event-banner-wish"
+  },
+  {
+    "id": "seven-day-celebration",
+    "group": "screens",
+    "category": "reward",
+    "title": "Celebration Login Rewards",
+    "title_zh": "庆典七日签到",
+    "tags": [
+      "daily login",
+      "celebration",
+      "seven day rewards",
+      "party game",
+      "event popup"
+    ],
+    "aspect_ratio": "16:9",
+    "doc": "prompts/reward.md#seven-day-celebration"
+  },
+  {
+    "id": "npc-dialogue-real",
+    "group": "screens",
+    "category": "social",
+    "title": "Cinematic Three Kingdoms Dialogue",
+    "title_zh": "写实剧情对话",
+    "tags": [
+      "npc",
+      "dialogue",
+      "three kingdoms",
+      "story",
+      "realism"
+    ],
+    "aspect_ratio": "16:9",
+    "doc": "prompts/social.md#npc-dialogue-real"
+  },
+  {
+    "id": "npc-dialogue-duo",
+    "group": "screens",
+    "category": "social",
+    "title": "Two-Character Story Dialogue",
+    "title_zh": "双人立绘对话",
+    "tags": [
+      "dialogue",
+      "character art",
+      "story",
+      "cartoon",
+      "chinese fantasy"
+    ],
+    "aspect_ratio": "16:9",
+    "doc": "prompts/social.md#npc-dialogue-duo"
+  },
+  {
+    "id": "chat-bubble-story",
+    "group": "screens",
+    "category": "social",
+    "title": "Chat Bubble Story Scene",
+    "title_zh": "聊天气泡式剧情",
+    "tags": [
+      "chat bubbles",
+      "story",
+      "dialogue",
+      "card game",
+      "messaging"
+    ],
+    "aspect_ratio": "16:9",
+    "doc": "prompts/social.md#chat-bubble-story"
+  },
+  {
+    "id": "visual-novel-pet",
+    "group": "screens",
+    "category": "social",
+    "title": "Visual Novel Dialogue With a Pet",
+    "title_zh": "视觉小说对话",
+    "tags": [
+      "visual novel",
+      "dialogue",
+      "character portrait",
+      "pet",
+      "cat"
+    ],
+    "aspect_ratio": "16:9",
+    "doc": "prompts/social.md#visual-novel-pet"
+  },
+  {
+    "id": "chat-channel",
+    "group": "screens",
+    "category": "social",
+    "title": "Multichannel Chat Panel",
+    "title_zh": "聊天频道",
+    "tags": [
+      "chat",
+      "channels",
+      "guild",
+      "messaging",
+      "fantasy"
+    ],
+    "aspect_ratio": "16:9",
+    "doc": "prompts/social.md#chat-channel"
+  },
+  {
+    "id": "chat-social-party",
+    "group": "screens",
+    "category": "social",
+    "title": "Party Game Chat and Team Finder",
+    "title_zh": "派对游戏消息页",
+    "tags": [
+      "party game",
+      "chat",
+      "team finder",
+      "recruitment",
+      "multiplayer"
+    ],
+    "aspect_ratio": "16:9",
+    "doc": "prompts/social.md#chat-social-party"
+  },
+  {
+    "id": "friend-recommend",
+    "group": "screens",
+    "category": "social",
+    "title": "Suggested Friends Popup",
+    "title_zh": "推荐好友",
+    "tags": [
+      "friends",
+      "recommendations",
+      "player cards",
+      "social",
+      "popup"
+    ],
+    "aspect_ratio": "16:9",
+    "doc": "prompts/social.md#friend-recommend"
+  },
+  {
+    "id": "friend-trendy",
+    "group": "screens",
+    "category": "social",
+    "title": "Futuristic Friend Requests",
+    "title_zh": "潮流好友申请",
+    "tags": [
+      "friend requests",
+      "sci-fi",
+      "social",
+      "player list",
+      "cyan"
+    ],
+    "aspect_ratio": "16:9",
+    "doc": "prompts/social.md#friend-trendy"
+  },
+  {
+    "id": "guild-home",
+    "group": "screens",
+    "category": "social",
+    "title": "Alliance Home Screen",
+    "title_zh": "联盟主页",
+    "tags": [
+      "alliance",
+      "guild",
+      "strategy",
+      "badge",
+      "dashboard"
+    ],
+    "aspect_ratio": "16:9",
+    "doc": "prompts/social.md#guild-home"
+  },
+  {
+    "id": "guild-city",
+    "group": "screens",
+    "category": "social",
+    "title": "Guild Capital City",
+    "title_zh": "军团主城场景",
+    "tags": [
+      "guild",
+      "city",
+      "overhead view",
+      "palace",
+      "chinese fantasy"
+    ],
+    "aspect_ratio": "16:9",
+    "doc": "prompts/social.md#guild-city"
+  },
+  {
+    "id": "career-profile-pc",
+    "group": "screens",
+    "category": "system",
+    "title": "Hero Shooter Career Overview",
+    "title_zh": "生涯数据页",
+    "tags": [
+      "career",
+      "player stats",
+      "profile",
+      "hero shooter",
+      "pc"
+    ],
+    "aspect_ratio": "16:9",
+    "doc": "prompts/system.md#career-profile-pc"
+  },
+  {
+    "id": "player-info-3d",
+    "group": "screens",
+    "category": "system",
+    "title": "Tiny Adventurer Profile",
+    "title_zh": "角色信息页",
+    "tags": [
+      "player profile",
+      "3d character",
+      "gear",
+      "stats",
+      "adventure"
+    ],
+    "aspect_ratio": "16:9",
+    "doc": "prompts/system.md#player-info-3d"
+  },
+  {
+    "id": "player-card-anime",
+    "group": "screens",
+    "category": "system",
+    "title": "Dress-Up Game Profile Card",
+    "title_zh": "个人名片",
+    "tags": [
+      "profile card",
+      "anime",
+      "dress up",
+      "character art",
+      "social"
+    ],
+    "aspect_ratio": "16:9",
+    "doc": "prompts/system.md#player-card-anime"
+  },
+  {
+    "id": "mailbox-scroll",
+    "group": "screens",
+    "category": "system",
+    "title": "Scroll-Style Mailbox",
+    "title_zh": "邮件",
+    "tags": [
+      "inbox",
+      "mail",
+      "scroll",
+      "rewards",
+      "attachments"
+    ],
+    "aspect_ratio": "16:9",
+    "doc": "prompts/system.md#mailbox-scroll"
+  },
+  {
+    "id": "mailbox-cartoon",
+    "group": "screens",
+    "category": "system",
+    "title": "Cartoon Fantasy Mailbox",
+    "title_zh": "卡通邮件",
+    "tags": [
+      "inbox",
+      "mail",
+      "fantasy",
+      "rewards",
+      "attachments"
+    ],
+    "aspect_ratio": "16:9",
+    "doc": "prompts/system.md#mailbox-cartoon"
+  },
+  {
+    "id": "character-sheet-real",
+    "group": "screens",
+    "category": "system",
+    "title": "Survival Character Sheet",
+    "title_zh": "写实角色信息",
+    "tags": [
+      "character sheet",
+      "survival",
+      "equipment",
+      "stats",
+      "post-apocalyptic"
+    ],
+    "aspect_ratio": "16:9",
+    "doc": "prompts/system.md#character-sheet-real"
+  },
+  {
+    "id": "settings-party",
+    "group": "screens",
+    "category": "system",
+    "title": "Party Game Graphics Settings",
+    "title_zh": "画质设置",
+    "tags": [
+      "graphics",
+      "settings",
+      "quality presets",
+      "party game",
+      "toggles"
+    ],
+    "aspect_ratio": "16:9",
+    "doc": "prompts/system.md#settings-party"
+  },
+  {
+    "id": "settings-tactical",
+    "group": "screens",
+    "category": "system",
+    "title": "Tactical Game Settings",
+    "title_zh": "战术游戏设置",
+    "tags": [
+      "settings",
+      "tactical",
+      "survival",
+      "segmented controls",
+      "account"
+    ],
+    "aspect_ratio": "16:9",
+    "doc": "prompts/system.md#settings-tactical"
+  },
+  {
+    "id": "pause-arc-menu",
+    "group": "screens",
+    "category": "system",
+    "title": "Curved Pause Menu",
+    "title_zh": "弧形暂停菜单",
+    "tags": [
+      "pause menu",
+      "adventure",
+      "console",
+      "narrative",
+      "sunset"
+    ],
+    "aspect_ratio": "16:9",
+    "doc": "prompts/system.md#pause-arc-menu"
+  },
+  {
+    "id": "pause-chapter",
+    "group": "screens",
+    "category": "system",
+    "title": "Chapter Pause Screen",
+    "title_zh": "章节暂停",
+    "tags": [
+      "pause menu",
+      "card rpg",
+      "chapter",
+      "objectives",
+      "battle"
+    ],
+    "aspect_ratio": "16:9",
+    "doc": "prompts/system.md#pause-chapter"
+  },
+  {
+    "id": "gui-button-kit",
+    "group": "assets",
+    "category": "asset-gui",
+    "title": "Multicolor Button Kit",
+    "title_zh": "多色按钮套件",
+    "tags": [
+      "buttons",
+      "gui kit",
+      "toggle",
+      "switch",
+      "icons",
+      "pressed state",
+      "按键",
+      "按钮",
+      "开关"
+    ],
+    "aspect_ratio": "16:9",
+    "doc": "prompts/asset-gui.md#gui-button-kit"
+  },
+  {
+    "id": "gui-title-ribbons",
+    "group": "assets",
+    "category": "asset-gui",
+    "title": "Title Ribbons and Rarity Tags",
+    "title_zh": "标题横幅与稀有度标签",
+    "tags": [
+      "ribbons",
+      "banners",
+      "rarity tags",
+      "title panels",
+      "battle pass"
+    ],
+    "aspect_ratio": "16:9",
+    "doc": "prompts/asset-gui.md#gui-title-ribbons"
+  },
+  {
+    "id": "gui-popup-frames",
+    "group": "assets",
+    "category": "asset-gui",
+    "title": "Popup and Panel Frames",
+    "title_zh": "弹窗与面板框",
+    "tags": [
+      "popup",
+      "panel frames",
+      "nine-slice",
+      "tooltip",
+      "dialog",
+      "tabs",
+      "九宫格",
+      "九切片",
+      "弹窗底板"
+    ],
+    "aspect_ratio": "16:9",
+    "doc": "prompts/asset-gui.md#gui-popup-frames"
+  },
+  {
+    "id": "gui-hud-bars",
+    "group": "assets",
+    "category": "asset-gui",
+    "title": "Progress Bars and HUD Kit",
+    "title_zh": "进度条与 HUD",
+    "tags": [
+      "hud",
+      "health bar",
+      "experience bar",
+      "slider",
+      "progress bar",
+      "currency",
+      "hp",
+      "xp",
+      "血条",
+      "经验条",
+      "生命值",
+      "血量",
+      "进度条"
+    ],
+    "aspect_ratio": "16:9",
+    "doc": "prompts/asset-gui.md#gui-hud-bars"
+  },
+  {
+    "id": "gui-avatar-frames",
+    "group": "assets",
+    "category": "asset-gui",
+    "title": "Seasonal Avatar Frames",
+    "title_zh": "头像框",
+    "tags": [
+      "avatar frames",
+      "portrait",
+      "rarity",
+      "holiday",
+      "profile"
+    ],
+    "aspect_ratio": "16:9",
+    "doc": "prompts/asset-gui.md#gui-avatar-frames"
+  },
+  {
+    "id": "gui-card-frames",
+    "group": "assets",
+    "category": "asset-gui",
+    "title": "Character Card Frames",
+    "title_zh": "角色卡牌框",
+    "tags": [
+      "card frames",
+      "collectible cards",
+      "rarity",
+      "stars",
+      "portrait"
+    ],
+    "aspect_ratio": "16:9",
+    "doc": "prompts/asset-gui.md#gui-card-frames"
+  },
+  {
+    "id": "gui-shop-cards",
+    "group": "assets",
+    "category": "asset-gui",
+    "title": "Shop Currency Bundle Cards",
+    "title_zh": "商城礼包卡",
+    "tags": [
+      "shop",
+      "store cards",
+      "bundles",
+      "diamonds",
+      "coins",
+      "discounts"
+    ],
+    "aspect_ratio": "16:9",
+    "doc": "prompts/asset-gui.md#gui-shop-cards"
+  },
+  {
+    "id": "gui-daily-spin",
+    "group": "assets",
+    "category": "asset-gui",
+    "title": "Daily Prize Wheel Components",
+    "title_zh": "每日转盘组件",
+    "tags": [
+      "daily spin",
+      "prize wheel",
+      "rewards",
+      "pointer",
+      "buttons"
+    ],
+    "aspect_ratio": "16:9",
+    "doc": "prompts/asset-gui.md#gui-daily-spin"
+  },
+  {
+    "id": "gui-battle-pass-kit",
+    "group": "assets",
+    "category": "asset-gui",
+    "title": "Battle Pass Components",
+    "title_zh": "通行证组件",
+    "tags": [
+      "battle pass",
+      "reward slots",
+      "level progression",
+      "free tier",
+      "premium tier"
+    ],
+    "aspect_ratio": "16:9",
+    "doc": "prompts/asset-gui.md#gui-battle-pass-kit"
+  },
+  {
+    "id": "gui-combat-lettering",
+    "group": "assets",
+    "category": "asset-gui",
+    "title": "Combat Callout Lettering",
+    "title_zh": "战斗提示艺术字",
+    "tags": [
+      "combat text",
+      "lettering",
+      "victory",
+      "critical hit",
+      "kill streak",
+      "countdown"
+    ],
+    "aspect_ratio": "16:9",
+    "doc": "prompts/asset-gui.md#gui-combat-lettering"
+  },
+  {
+    "id": "icons-casual-items",
+    "group": "assets",
+    "category": "asset-icons",
+    "title": "Casual Game Essentials",
+    "title_zh": "休闲游戏通用图标",
+    "tags": [
+      "casual game",
+      "icons",
+      "coins",
+      "treasure",
+      "items",
+      "rewards",
+      "三消",
+      "道具图标",
+      "通用图标"
+    ],
+    "aspect_ratio": "16:9",
+    "doc": "prompts/asset-icons.md#icons-casual-items"
+  },
+  {
+    "id": "icons-main-menu",
+    "group": "assets",
+    "category": "asset-icons",
+    "title": "RPG Main Menu Icons",
+    "title_zh": "主菜单功能图标",
+    "tags": [
+      "main menu",
+      "navigation",
+      "icons",
+      "rpg",
+      "inventory",
+      "quests"
+    ],
+    "aspect_ratio": "16:9",
+    "doc": "prompts/asset-icons.md#icons-main-menu"
+  },
+  {
+    "id": "icons-picto-white",
+    "group": "assets",
+    "category": "asset-icons",
+    "title": "White Silhouette Icon Set",
+    "title_zh": "白色剪影图标",
+    "tags": [
+      "silhouettes",
+      "monochrome",
+      "pictograms",
+      "flat icons",
+      "game ui"
+    ],
+    "aspect_ratio": "16:9",
+    "doc": "prompts/asset-icons.md#icons-picto-white"
+  },
+  {
+    "id": "icons-skills",
+    "group": "assets",
+    "category": "asset-icons",
+    "title": "Skill Icons",
+    "title_zh": "技能图标",
+    "tags": [
+      "skill icons",
+      "rpg",
+      "abilities",
+      "spells",
+      "magic",
+      "roguelike",
+      "ability icons",
+      "法术",
+      "魔法",
+      "肉鸽",
+      "技能图标",
+      "法术图标"
+    ],
+    "aspect_ratio": "16:9",
+    "doc": "prompts/asset-icons.md#icons-skills"
+  },
+  {
+    "id": "icons-stats-buffs",
+    "group": "assets",
+    "category": "asset-icons",
+    "title": "Stat and Status Effect Icons",
+    "title_zh": "属性与增益图标",
+    "tags": [
+      "stats",
+      "buffs",
+      "debuffs",
+      "status effects",
+      "attributes",
+      "rpg"
+    ],
+    "aspect_ratio": "16:9",
+    "doc": "prompts/asset-icons.md#icons-stats-buffs"
+  },
+  {
+    "id": "icons-weapon-tiers",
+    "group": "assets",
+    "category": "asset-icons",
+    "title": "Weapon and Equipment Tiers",
+    "title_zh": "武器装备分级图标",
+    "tags": [
+      "equipment",
+      "rarity",
+      "weapon icons",
+      "rpg",
+      "upgrades"
+    ],
+    "aspect_ratio": "16:9",
+    "doc": "prompts/asset-icons.md#icons-weapon-tiers"
+  },
+  {
+    "id": "icons-chest-tiers",
+    "group": "assets",
+    "category": "asset-icons",
+    "title": "Treasure Chest Tiers and Opening States",
+    "title_zh": "宝箱分级与开启状态",
+    "tags": [
+      "treasure chests",
+      "loot",
+      "rewards",
+      "rarity",
+      "open states"
+    ],
+    "aspect_ratio": "16:9",
+    "doc": "prompts/asset-icons.md#icons-chest-tiers"
+  },
+  {
+    "id": "icons-currency-piles",
+    "group": "assets",
+    "category": "asset-icons",
+    "title": "Currency Pile Tiers",
+    "title_zh": "货币堆叠分档",
+    "tags": [
+      "currency",
+      "coins",
+      "diamonds",
+      "bundles",
+      "shop",
+      "tiers"
+    ],
+    "aspect_ratio": "16:9",
+    "doc": "prompts/asset-icons.md#icons-currency-piles"
+  },
+  {
+    "id": "icons-resources",
+    "group": "assets",
+    "category": "asset-icons",
+    "title": "Gathering and Crafting Resources",
+    "title_zh": "采集资源图标",
+    "tags": [
+      "crafting",
+      "resource icons",
+      "gathering",
+      "farming",
+      "materials",
+      "survival"
+    ],
+    "aspect_ratio": "16:9",
+    "doc": "prompts/asset-icons.md#icons-resources"
+  },
+  {
+    "id": "icons-league-ranks",
+    "group": "assets",
+    "category": "asset-icons",
+    "title": "Competitive Rank Badges",
+    "title_zh": "段位徽章",
+    "tags": [
+      "rank badges",
+      "league",
+      "competitive",
+      "tiers",
+      "stars",
+      "emblems"
+    ],
+    "aspect_ratio": "16:9",
+    "doc": "prompts/asset-icons.md#icons-league-ranks"
+  },
+  {
+    "id": "chars-chibi-party",
+    "group": "assets",
+    "category": "asset-characters",
+    "title": "Chibi Adventuring Party",
+    "title_zh": "Q版冒险者小队",
+    "tags": [
+      "chibi",
+      "rpg",
+      "party",
+      "classes",
+      "character sheet"
+    ],
+    "aspect_ratio": "16:9",
+    "doc": "prompts/asset-characters.md#chars-chibi-party"
+  },
+  {
+    "id": "chars-pets",
+    "group": "assets",
+    "category": "asset-characters",
+    "title": "Pet Companions and Projectiles",
+    "title_zh": "萌宠伙伴与弹道",
+    "tags": [
+      "pets",
+      "companions",
+      "projectiles",
+      "cartoon",
+      "character sheet"
+    ],
+    "aspect_ratio": "16:9",
+    "doc": "prompts/asset-characters.md#chars-pets"
+  },
+  {
+    "id": "chars-enemy-wave",
+    "group": "assets",
+    "category": "asset-characters",
+    "title": "Enemy Wave Lineup",
+    "title_zh": "小怪兵团",
+    "tags": [
+      "mobs",
+      "monsters",
+      "enemy sprites",
+      "roguelike"
+    ],
+    "aspect_ratio": "16:9",
+    "doc": "prompts/asset-characters.md#chars-enemy-wave"
+  },
+  {
+    "id": "chars-bosses",
+    "group": "assets",
+    "category": "asset-characters",
+    "title": "Five Monster Bosses",
+    "title_zh": "Boss 怪物",
+    "tags": [
+      "bosses",
+      "monsters",
+      "fantasy",
+      "side view"
+    ],
+    "aspect_ratio": "16:9",
+    "doc": "prompts/asset-characters.md#chars-bosses"
+  },
+  {
+    "id": "chars-undead",
+    "group": "assets",
+    "category": "asset-characters",
+    "title": "Zombie Horde",
+    "title_zh": "末日丧尸",
+    "tags": [
+      "zombies",
+      "undead",
+      "post-apocalyptic",
+      "side view"
+    ],
+    "aspect_ratio": "16:9",
+    "doc": "prompts/asset-characters.md#chars-undead"
+  },
+  {
+    "id": "chars-top-view",
+    "group": "assets",
+    "category": "asset-characters",
+    "title": "Top-Down Characters and Skins",
+    "title_zh": "俯视角角色",
+    "tags": [
+      "top-down",
+      "skins",
+      "character sheet",
+      "palette swaps",
+      "俯视",
+      "俯视角",
+      "换皮",
+      "top down"
+    ],
+    "aspect_ratio": "16:9",
+    "doc": "prompts/asset-characters.md#chars-top-view"
+  },
+  {
+    "id": "chars-modular-parts",
+    "group": "assets",
+    "category": "asset-characters",
+    "title": "Mix-and-Match Character Parts",
+    "title_zh": "角色换装部件",
+    "tags": [
+      "modular",
+      "dress up",
+      "character creator",
+      "chibi",
+      "customization"
+    ],
+    "aspect_ratio": "16:9",
+    "doc": "prompts/asset-characters.md#chars-modular-parts"
+  },
+  {
+    "id": "chars-action-poses",
+    "group": "assets",
+    "category": "asset-characters",
+    "title": "Eight Character Poses",
+    "title_zh": "角色动作分解",
+    "tags": [
+      "poses",
+      "animation reference",
+      "chibi",
+      "sprite sheet",
+      "雪碧图",
+      "动作表",
+      "精灵图",
+      "sprite poses"
+    ],
+    "aspect_ratio": "16:9",
+    "doc": "prompts/asset-characters.md#chars-action-poses"
+  },
+  {
+    "id": "chars-spaceships",
+    "group": "assets",
+    "category": "asset-characters",
+    "title": "Top-Down Space Fleet",
+    "title_zh": "太空战机",
+    "tags": [
+      "spaceships",
+      "space shooter",
+      "top-down",
+      "skins"
+    ],
+    "aspect_ratio": "16:9",
+    "doc": "prompts/asset-characters.md#chars-spaceships"
+  },
+  {
+    "id": "chars-pixel-monsters",
+    "group": "assets",
+    "category": "asset-characters",
+    "title": "Pixel RPG Bestiary",
+    "title_zh": "像素怪物图鉴",
+    "tags": [
+      "pixel art",
+      "monsters",
+      "bestiary",
+      "rpg",
+      "32x32"
+    ],
+    "aspect_ratio": "16:9",
+    "doc": "prompts/asset-characters.md#chars-pixel-monsters"
+  },
+  {
+    "id": "scene-town-buildings",
+    "group": "assets",
+    "category": "asset-scenes",
+    "title": "Town Building Upgrades",
+    "title_zh": "城镇建筑升级",
+    "tags": [
+      "isometric",
+      "city builder",
+      "upgrades",
+      "buildings",
+      "模拟经营",
+      "主城",
+      "城建",
+      "等距建筑"
+    ],
+    "aspect_ratio": "16:9",
+    "doc": "prompts/asset-scenes.md#scene-town-buildings"
+  },
+  {
+    "id": "scene-sidescroll-stage",
+    "group": "assets",
+    "category": "asset-scenes",
+    "title": "Side-Scrolling Forest Stage",
+    "title_zh": "横版关卡背景",
+    "tags": [
+      "platformer",
+      "side scroller",
+      "background",
+      "forest",
+      "parallax"
+    ],
+    "aspect_ratio": "16:9",
+    "doc": "prompts/asset-scenes.md#scene-sidescroll-stage"
+  },
+  {
+    "id": "scene-age-stages",
+    "group": "assets",
+    "category": "asset-scenes",
+    "title": "Six Eras of Battlefields",
+    "title_zh": "时代战场 6 连",
+    "tags": [
+      "side view",
+      "eras",
+      "strategy",
+      "battlefield",
+      "fortresses"
+    ],
+    "aspect_ratio": "16:9",
+    "doc": "prompts/asset-scenes.md#scene-age-stages"
+  },
+  {
+    "id": "scene-terrain-tiles",
+    "group": "assets",
+    "category": "asset-scenes",
+    "title": "Top-Down Terrain Tiles",
+    "title_zh": "俯视地形瓦片",
+    "tags": [
+      "tileset",
+      "tilemap",
+      "top-down",
+      "terrain",
+      "seamless",
+      "地形拼接",
+      "地图块",
+      "瓦片地图"
+    ],
+    "aspect_ratio": "16:9",
+    "doc": "prompts/asset-scenes.md#scene-terrain-tiles"
+  },
+  {
+    "id": "scene-village-map",
+    "group": "assets",
+    "category": "asset-scenes",
+    "title": "Forest Village Map",
+    "title_zh": "俯视森林村庄",
+    "tags": [
+      "village",
+      "top-down",
+      "map",
+      "forest",
+      "tilemap"
+    ],
+    "aspect_ratio": "16:9",
+    "doc": "prompts/asset-scenes.md#scene-village-map"
+  },
+  {
+    "id": "scene-nature-props",
+    "group": "assets",
+    "category": "asset-scenes",
+    "title": "Seasonal Nature Props",
+    "title_zh": "自然场景小物件",
+    "tags": [
+      "environment",
+      "foliage",
+      "seasons",
+      "props",
+      "biomes"
+    ],
+    "aspect_ratio": "16:9",
+    "doc": "prompts/asset-scenes.md#scene-nature-props"
+  },
+  {
+    "id": "scene-fortress-sides",
+    "group": "assets",
+    "category": "asset-scenes",
+    "title": "Side-View Fortresses",
+    "title_zh": "侧视要塞与城门",
+    "tags": [
+      "bases",
+      "fortress",
+      "side view",
+      "tower defense"
+    ],
+    "aspect_ratio": "16:9",
+    "doc": "prompts/asset-scenes.md#scene-fortress-sides"
+  },
+  {
+    "id": "scene-platform-tiles",
+    "group": "assets",
+    "category": "asset-scenes",
+    "title": "Platformer Level Tiles",
+    "title_zh": "横版平台地块",
+    "tags": [
+      "platformer",
+      "tileset",
+      "side scroller",
+      "dungeon",
+      "platforms",
+      "横版地块",
+      "跳台",
+      "平台跳跃",
+      "tilemap"
+    ],
+    "aspect_ratio": "16:9",
+    "doc": "prompts/asset-scenes.md#scene-platform-tiles"
+  },
+  {
+    "id": "scene-lowpoly-island",
+    "group": "assets",
+    "category": "asset-scenes",
+    "title": "Low-Poly Floating Island",
+    "title_zh": "3D 低模海岛",
+    "tags": [
+      "low poly",
+      "island",
+      "diorama",
+      "3d",
+      "lighthouse"
+    ],
+    "aspect_ratio": "16:9",
+    "doc": "prompts/asset-scenes.md#scene-lowpoly-island"
+  },
+  {
+    "id": "scene-lowpoly-village",
+    "group": "assets",
+    "category": "asset-scenes",
+    "title": "Low-Poly Cat Village",
+    "title_zh": "3D 低模主题村庄",
+    "tags": [
+      "low poly",
+      "village",
+      "cats",
+      "buildings",
+      "props"
+    ],
+    "aspect_ratio": "16:9",
+    "doc": "prompts/asset-scenes.md#scene-lowpoly-village"
+  },
+  {
+    "id": "props-3d-game-icons",
+    "group": "assets",
+    "category": "asset-props",
+    "title": "3D Game Icons",
+    "title_zh": "3D 游戏图标",
+    "tags": [
+      "low poly",
+      "icons",
+      "collectibles",
+      "3d"
+    ],
+    "aspect_ratio": "16:9",
+    "doc": "prompts/asset-props.md#props-3d-game-icons"
+  },
+  {
+    "id": "props-3d-weapons",
+    "group": "assets",
+    "category": "asset-props",
+    "title": "Fantasy Gear Rarities",
+    "title_zh": "3D 低模奇幻武器",
+    "tags": [
+      "fantasy",
+      "loot",
+      "rarity tiers",
+      "low poly",
+      "rpg"
+    ],
+    "aspect_ratio": "16:9",
+    "doc": "prompts/asset-props.md#props-3d-weapons"
+  },
+  {
+    "id": "props-3d-food",
+    "group": "assets",
+    "category": "asset-props",
+    "title": "Cute 3D Food Set",
+    "title_zh": "3D 可爱食物",
+    "tags": [
+      "low poly",
+      "food",
+      "restaurant",
+      "cooking",
+      "3d"
+    ],
+    "aspect_ratio": "16:9",
+    "doc": "prompts/asset-props.md#props-3d-food"
+  },
+  {
+    "id": "props-3d-animal-heads",
+    "group": "assets",
+    "category": "asset-props",
+    "title": "3D Animal Avatars",
+    "title_zh": "3D 动物头像",
+    "tags": [
+      "animals",
+      "avatars",
+      "low poly",
+      "cute",
+      "heads"
+    ],
+    "aspect_ratio": "16:9",
+    "doc": "prompts/asset-props.md#props-3d-animal-heads"
+  },
+  {
+    "id": "props-3d-survival",
+    "group": "assets",
+    "category": "asset-props",
+    "title": "Survival Inventory",
+    "title_zh": "3D 生存道具",
+    "tags": [
+      "survival",
+      "inventory",
+      "camping",
+      "low poly",
+      "props"
+    ],
+    "aspect_ratio": "16:9",
+    "doc": "prompts/asset-props.md#props-3d-survival"
+  },
+  {
+    "id": "props-3d-rpg",
+    "group": "assets",
+    "category": "asset-props",
+    "title": "3D RPG Inventory",
+    "title_zh": "3D RPG 道具",
+    "tags": [
+      "rpg",
+      "inventory",
+      "low poly",
+      "loot",
+      "potions"
+    ],
+    "aspect_ratio": "16:9",
+    "doc": "prompts/asset-props.md#props-3d-rpg"
+  },
+  {
+    "id": "props-3d-scifi-guns",
+    "group": "assets",
+    "category": "asset-props",
+    "title": "Sci-Fi Blaster Skins",
+    "title_zh": "3D 科幻枪械",
+    "tags": [
+      "sci-fi",
+      "skins",
+      "low poly",
+      "blasters",
+      "side view"
+    ],
+    "aspect_ratio": "16:9",
+    "doc": "prompts/asset-props.md#props-3d-scifi-guns"
+  },
+  {
+    "id": "props-3d-mart",
+    "group": "assets",
+    "category": "asset-props",
+    "title": "Supermarket Goods",
+    "title_zh": "3D 超市商品",
+    "tags": [
+      "shopping",
+      "retail",
+      "groceries",
+      "low poly",
+      "store"
+    ],
+    "aspect_ratio": "16:9",
+    "doc": "prompts/asset-props.md#props-3d-mart"
+  },
+  {
+    "id": "props-3d-medieval",
+    "group": "assets",
+    "category": "asset-props",
+    "title": "Medieval Village Props",
+    "title_zh": "3D 中世纪场景道具",
+    "tags": [
+      "medieval",
+      "village",
+      "environment",
+      "low poly",
+      "props"
+    ],
+    "aspect_ratio": "16:9",
+    "doc": "prompts/asset-props.md#props-3d-medieval"
+  },
+  {
+    "id": "props-3d-beach",
+    "group": "assets",
+    "category": "asset-props",
+    "title": "Beach Resort Props",
+    "title_zh": "3D 海滩道具",
+    "tags": [
+      "beach",
+      "summer",
+      "resort",
+      "low poly",
+      "props"
+    ],
+    "aspect_ratio": "16:9",
+    "doc": "prompts/asset-props.md#props-3d-beach"
+  },
+  {
+    "id": "vfx-hit-impacts",
+    "group": "assets",
+    "category": "asset-vfx",
+    "title": "Hit Sparks and Slash Arcs",
+    "title_zh": "打击特效",
+    "tags": [
+      "vfx",
+      "impact",
+      "slash",
+      "hit sparks",
+      "critical hit"
+    ],
+    "aspect_ratio": "16:9",
+    "doc": "prompts/asset-vfx.md#vfx-hit-impacts"
+  },
+  {
+    "id": "vfx-explosion-frames",
+    "group": "assets",
+    "category": "asset-vfx",
+    "title": "Explosion Sprite Sequences",
+    "title_zh": "爆炸序列帧",
+    "tags": [
+      "vfx",
+      "explosion",
+      "sprite sheet",
+      "animation",
+      "frames",
+      "帧动画",
+      "序列帧",
+      "雪碧图",
+      "爆炸特效"
+    ],
+    "aspect_ratio": "16:9",
+    "doc": "prompts/asset-vfx.md#vfx-explosion-frames"
+  },
+  {
+    "id": "vfx-magic-circles",
+    "group": "assets",
+    "category": "asset-vfx",
+    "title": "Eight Magic Circles",
+    "title_zh": "魔法阵",
+    "tags": [
+      "vfx",
+      "magic circles",
+      "runes",
+      "spell",
+      "top-down"
+    ],
+    "aspect_ratio": "16:9",
+    "doc": "prompts/asset-vfx.md#vfx-magic-circles"
+  },
+  {
+    "id": "vfx-elements",
+    "group": "assets",
+    "category": "asset-vfx",
+    "title": "Elemental Spell Bursts",
+    "title_zh": "元素爆发特效",
+    "tags": [
+      "vfx",
+      "elements",
+      "skills",
+      "spells",
+      "magic"
+    ],
+    "aspect_ratio": "16:9",
+    "doc": "prompts/asset-vfx.md#vfx-elements"
+  },
+  {
+    "id": "vfx-buff-auras",
+    "group": "assets",
+    "category": "asset-vfx",
+    "title": "Buff Auras and Shields",
+    "title_zh": "增益光环",
+    "tags": [
+      "vfx",
+      "buffs",
+      "shield",
+      "aura",
+      "level up"
+    ],
+    "aspect_ratio": "16:9",
+    "doc": "prompts/asset-vfx.md#vfx-buff-auras"
+  },
+  {
+    "id": "vfx-projectiles",
+    "group": "assets",
+    "category": "asset-vfx",
+    "title": "Projectile Trails",
+    "title_zh": "弹道投射物",
+    "tags": [
+      "vfx",
+      "projectiles",
+      "trails",
+      "magic",
+      "particles"
+    ],
+    "aspect_ratio": "16:9",
+    "doc": "prompts/asset-vfx.md#vfx-projectiles"
+  },
+  {
+    "id": "vfx-pickups",
+    "group": "assets",
+    "category": "asset-vfx",
+    "title": "Pickups and Rewards",
+    "title_zh": "拾取与奖励闪光",
+    "tags": [
+      "vfx",
+      "rewards",
+      "pickups",
+      "loot",
+      "particles"
+    ],
+    "aspect_ratio": "16:9",
+    "doc": "prompts/asset-vfx.md#vfx-pickups"
+  },
+  {
+    "id": "vfx-ui-shine",
+    "group": "assets",
+    "category": "asset-vfx",
+    "title": "UI Glow Overlays",
+    "title_zh": "UI 光效",
+    "tags": [
+      "ui",
+      "vfx",
+      "glow",
+      "overlay",
+      "shine"
+    ],
+    "aspect_ratio": "16:9",
+    "doc": "prompts/asset-vfx.md#vfx-ui-shine"
+  },
+  {
+    "id": "vfx-smoke-dust",
+    "group": "assets",
+    "category": "asset-vfx",
+    "title": "Smoke, Dust and Speed Lines",
+    "title_zh": "烟尘与气流",
+    "tags": [
+      "vfx",
+      "smoke",
+      "dust",
+      "speed lines",
+      "movement"
+    ],
+    "aspect_ratio": "16:9",
+    "doc": "prompts/asset-vfx.md#vfx-smoke-dust"
+  },
+  {
+    "id": "vfx-heal-portal",
+    "group": "assets",
+    "category": "asset-vfx",
+    "title": "Healing and Teleport Effects",
+    "title_zh": "治疗与传送门",
+    "tags": [
+      "vfx",
+      "healing",
+      "teleport",
+      "portal",
+      "magic"
+    ],
+    "aspect_ratio": "16:9",
+    "doc": "prompts/asset-vfx.md#vfx-heal-portal"
+  }
+]

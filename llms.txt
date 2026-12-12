@@ -1,0 +1,42 @@
+# Awesome Game Asset Prompts by Mochu AI · 魔触AI
+
+> 160 bilingual image prompts for game UI and game art. 100 screens and 60 asset prompts. The text works offline. Each template_url points to one Mochu AI detail page. Preview and copy without signing in. The 使用模板 button requires sign-in and loads the original Chinese prompt. Paste edits in the editor.
+
+## Start here
+
+- [English gallery](README.md)
+- [中文图库](README.zh-CN.md)
+- [Agent Skill](skills/mochu-game-assets/SKILL.md)
+- [Compact TSV catalog](skills/mochu-game-assets/references/index.tsv)
+- [JSON search index](data/index.json)
+- [Complete English and Chinese prompts](data/prompts.json)
+- [Field descriptions](data/README.md)
+- [Text license and image exclusions](LICENSE)
+
+## Collections
+
+- [Login & opening · 登录与开场](prompts/opening.md)
+- [Home & lobbies · 主界面与大厅](prompts/lobby.md)
+- [Combat & HUD · 战斗与HUD](prompts/battle.md)
+- [Results & callouts · 战斗提示与结算](prompts/result.md)
+- [Character progression · 角色与养成](prompts/growth.md)
+- [Inventory & items · 背包与道具](prompts/items.md)
+- [Shop & gacha · 商城与抽卡](prompts/shop.md)
+- [Rewards & events · 奖励与活动](prompts/reward.md)
+- [Social & dialogue · 社交与对话](prompts/social.md)
+- [Settings & dialogs · 系统与弹窗](prompts/system.md)
+- [GUI kits · GUI 套件](prompts/asset-gui.md)
+- [Icons · 图标素材](prompts/asset-icons.md)
+- [Characters · 角色素材](prompts/asset-characters.md)
+- [Environments & tiles · 场景与地块](prompts/asset-scenes.md)
+- [3D prop renders · 3D 道具](prompts/asset-props.md)
+- [Visual effects · 特效素材](prompts/asset-vfx.md)
+
+## Mochu AI
+
+- [Game asset creation platform](https://www.mochu.art/)
+- [GitHub repository](https://github.com/TOPUI2030/awesome-game-asset-prompts)
+- [Product guide in Chinese](https://www.mochu.art/product-guide.html)
+- [Consistent item icons](https://www.mochu.art/guides/style-continuation.html)
+- [Translucent VFX](https://www.mochu.art/guides/vfx-matting.html)
+- [Character PSD layers](https://www.mochu.art/guides/character-psd.html)

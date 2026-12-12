@@ -1,0 +1,161 @@
+category	id	english	中文	ratio	keywords
+opening	login-party	Party Game Login Screen	派对游戏登录页	16:9	party game, login screen, mascots, candy colors, 大角色 + 微信/QQ登录
+opening	login-enter-server	Fantasy Login and Server Switch	Logo + 换服进入页	16:9	login screen, server selection, xianxia, cartoon, 3d, 立体 Logo、服务器条与进入游戏
+opening	login-portrait-ink	Ink Wash Wuxia Login Screen	竖屏国风登录页	9:16	portrait, login screen, wuxia, ink wash, calligraphy, 书法 Logo + 笔刷按钮
+opening	server-select	Server Selection Dialog	选择服务器	16:9	server selection, dialog, xianxia, server status, 战区页签 + 爆满角标
+opening	face-custom	Realistic Face Customization	写实捏脸	16:9	character creator, face presets, realistic, avatar editor, 脸型预设格与侧边工具
+opening	class-select-chibi	Chibi Character Class Selection	Q版创角选职业	16:9	character creation, class selection, chibi, xianxia, skill icons, 技能图标 + 性别与昵称
+opening	outfit-select-party	Party Game Costume Selection	派对游戏套装选择	16:9	party game, costume selection, mascots, character preview, 角色展示 + 套装卡板
+opening	announcement	System Announcement Dialog	系统公告	16:9	announcement, dialog, event banner, chinese fantasy, 活动横幅 + 公告列表
+opening	loading-tip	Illustrated Loading Screen With Gameplay Tip	加载页小贴士	16:9	loading screen, gameplay tip, progress bar, fantasy illustration, 全屏插画 + 下载条 + 提示横幅
+opening	chapter-title	Ink Wash Chapter Title Card	章节标题过场	16:9	chapter title, transition, ink wash, calligraphy, battlefield, 竖排书法章节名
+lobby	lobby-hero-shooter	Hero Shooter Lobby	英雄射击大厅	16:9	hero shooter, pc lobby, team lineup, event cards, 英雄群像 + 左侧活动卡
+lobby	lobby-party-open	Open Plaza Party Game Lobby	派对游戏开放大厅	16:9	party game, open lobby, 3d plaza, virtual joystick, daily quests, 3D 广场 + 摇杆 + 任务栏
+lobby	lobby-trendy-portrait	Street Style Portrait Home Screen	潮流竖屏主界面	9:16	portrait, home screen, street style, graffiti, album cover, 唱片封面 + PLAY 按钮
+lobby	lobby-casual-home	Casual Match-3 Castle Home Screen	三消休闲主界面	9:16	match three, casual game, portrait, castle, level selector, 城堡庭院 + 关卡大按钮
+lobby	lobby-airship-hub	Steampunk Airship Hub	场景化主城	16:9	steampunk, airship, interactive hub, chibi, game lobby, 可点击的场景物件 + 底部功能栏
+lobby	lobby-xianxia-scroll	Xianxia Mountain City Hub	竖屏仙侠山海主城	9:16	xianxia, portrait, city hub, cloudscape, calligraphy, 云海楼阁 + 竖条名牌
+lobby	mini-zombie-lobby	Post-Apocalyptic Mini-Game Level Lobby	小游戏关卡大厅	9:16	mini game, portrait, post apocalypse, level selection, diorama, 关卡模型 + 开始游戏
+lobby	mini-xiuxian-idle	Idle Cultivation Mini-Game Home Screen	小游戏修仙挂机主界面	9:16	idle game, cultivation, portrait, ink wash, equipment grid, 古树场景 + 境界条 + 装备格
+lobby	mini-mushroom-idle	Idle Mushroom Battle Home Screen	小游戏放置战斗主界面	9:16	idle game, portrait, mushroom hero, inventory grid, mini game, 上半战斗 + 下半格子背包
+lobby	mode-select	Party Game Mode Selection	玩法选择	16:9	party game, mode selection, mode cards, ranked play, casual play, 排位/休闲大卡 + 娱乐模式格
+battle	hero-select-ring	Hero Selection Wheel	英雄选择	16:9	hero shooter, character selection, portrait wheel, neon city, pc game, 弧形头像轮盘 + 大立绘
+battle	iso-tactical-pc	Top-Down Tactical Shooter HUD	俯视角战术射击	16:9	top down, sci fi, tactical shooter, skill bar, radar, 技能栏 + 圆形雷达
+battle	slg-army-battle	Strategy Game Army Clash	SLG 军团对战	16:9	strategy game, army battle, mobile game, top down, commander cards, 方阵对冲 + 双方武将信息
+battle	grid-srpg	Grid-Based Tactical RPG Battle	格子战棋战斗	16:9	tactical rpg, grid battle, three kingdoms, chibi, movement range, 移动范围格 + 角色属性卡
+battle	match3-pvp	Match-3 PvP Duel	三消对战	9:16	match three, pvp, gem board, portrait, turn indicator, 上方对战区 + 宝石棋盘
+battle	side-turn-battle	Side-View Turn-Based RPG Battle	横版回合战斗	16:9	turn based, rpg, side view, chibi, healing numbers, 队伍对敌 + 大号治疗数字
+battle	mini-zombie-battle	Portrait Zombie Defense Battle	小游戏竖屏防线射击	9:16	portrait, zombie horde, defense game, top down, mini game, 尸潮下压 + 底部防线
+battle	mini-roguelike-skill	Roguelike Skill Choice Cards	肉鸽三选一技能	9:16	roguelike, skill selection, three choices, portrait, mini game, roguelite, level up, 升级弹窗, 技能三选一, 肉鸽升级, 三选一, 升级选卡, 三张竖卡 + 刷新
+battle	enemy-turn-banner	Enemy Turn Sword Emblem	回合切换提示	16:9	turn change, tactical rpg, sword emblem, combat overlay, 大剑形「敌方回合」标
+battle	boss-warning-tape	Boss Warning Tape Banner	强敌来袭警告	16:9	boss warning, caution tape, battle hud, comic style, 黄黑警戒带横幅
+result	victory-lineup	Six-Hero Victory Lineup	胜利全队站位	16:9	victory screen, hero shooter, team lineup, commendations, pc game, 六人英雄排排站 + 点赞
+result	victory-fan	Folding Fan Victory Screen	折扇胜利结算	16:9	victory screen, folding fan, chinese fantasy, loot rewards, ink wash, 大立绘 + 折扇「胜」+ 奖励
+result	team-mvp-result	Squad Ranking and MVP Results	小队排名结算	16:9	squad results, mvp, team ranking, survival shooter, realistic, 四人站位 + MVP 金框
+result	victory-scroll	Victory Reward Scroll	卷轴式胜利	16:9	victory screen, card game, reward scroll, anime, chinese fantasy, 金字「胜利」+ 卷轴奖励栏
+result	mini-challenge-success	Mini-Game Challenge Results	小游戏挑战成功	9:16	stage clear, portrait, rewards, damage breakdown, mini game, 警戒条大字 + 奖励 + 技能伤害表
+result	rank-up-badge	Silver Rank Promotion Badge	段位晋升	16:9	rank up, silver badge, shield emblem, promotion screen, 大徽章 + 恭喜达到
+result	vs-duel	Arena Duel Intro	竞技场对决	16:9	versus screen, duel, arena, team portraits, cartoon, 双英雄对冲 + 中央「对决」
+result	match-found	Match Found Lobby Overlay	匹配成功	16:9	matchmaking, hero shooter, mech, team slots, pc lobby, 大字匹配成功 + 队伍槽
+result	battle-stats	Two-Team Battle Statistics	战斗统计	16:9	battle stats, damage bars, team comparison, chinese fantasy, 我方/敌方双栏数据条
+result	level-up-wings	Winged Level-Up Stat Comparison	升级属性提升	16:9	level up, stat comparison, glowing wings, reward popup, 羽翼「升级」+ 前后数值
+growth	hero-detail-ssr	SSR Character Profile	SSR 角色详情	16:9	character profile, hero stats, star upgrade, mushroom mage, companion skills, 左侧卡列 + 大模型 + 星级等级
+growth	hero-roster-pc	Hero Roster Grid	英雄图鉴网格	16:9	hero shooter, roster, character select, role filter, desktop ui, 斜切白底 + 2 行英雄卡
+growth	general-gallery	Three Kingdoms General Gallery	武将竖卡长廊	16:9	three kingdoms, character roster, portrait cards, chinese calligraphy, 五张竖长立绘卡 + 名号
+growth	hero-upgrade-portrait	Companion Level Up	竖屏伙伴升级	9:16	companion upgrade, portrait ui, fox mage, stats, level up, 角色模型 + 双栏能力值
+growth	skill-book	Squad Skill Details	阵容技能详情	16:9	squad, skill book, character stats, card rpg, shoji, 左侧头像列 + 立绘 + 书页属性
+growth	ability-tree	Ability Tree	能力之树	16:9	skill tree, ability nodes, experience, action adventure, side scroller, 环形技能节点 + 发光核心
+growth	outfit-wardrobe	Character Outfit Wardrobe	时装换装	16:9	wardrobe, skins, cosmetics, character customization, chinese fantasy, 立绘展示 + 皮肤卡 + 属性加成
+growth	pet-collection	Spirit Beast Collection	灵兽收集格	9:16	pet collection, bestiary, portrait ui, simulation, ink wash, 竖屏动物卡网格
+growth	formation-order	Squad Turn Order	行动顺序编队	16:9	turn order, formation, auto battle, three kingdoms, tactical rpg, 六个位置槽 + 角色卡
+growth	general-codex	Famous Generals Codex	名将谱图鉴	16:9	codex, three kingdoms, collection, folding album, ink painting, 折页屏风式黑白立绘
+items	inventory-popup	Inventory Popup	背包弹窗	16:9	inventory, item grid, quantity selector, strategy game, 道具格 + NEW 角标 + 数量选择
+items	inventory-scroll	Paper Inventory Panel	国风背包	16:9	inventory, consumables, item slots, card rpg, wooden ui, 页签 + 格子 + 道具说明
+items	storage-transfer	Storage Locker Transfer	储物柜存取	16:9	storage, inventory transfer, survival game, item filter, 左右双栏 + 中间转移箭头
+items	crystal-breakthrough	Spirit Ring Breakthrough	水晶球突破	16:9	crystal orb, breakthrough, stat upgrade, spirit beast, card rpg, 发光水晶球 + 属性面板 + 材料
+items	dragon-forge	Dragon Altar Fusion	炼妖祭坛	16:9	fusion, crafting, dragon altar, rarity, chibi, 三个加号槽 + 中央宝鼎
+items	merge-book	Dragon Merge Book	合成图鉴书	16:9	merge game, dragon eggs, evolution, collection book, casual game, 进化阶段卡 + 三合一
+items	vip-daily-chests	Daily VIP Reward Chests	每日礼包宝箱	16:9	daily rewards, vip, loot chest, claim rewards, benefits, 左侧福利页签 + 三个宝箱卡
+items	merchant-shop	Merchant Exchange Shop	商人兑换铺	16:9	merchant, exchange shop, item prices, fantasy, card game, 道具格货架 + 大块头商人
+items	avatar-picker	Avatar and Frame Picker	头像与头像框	16:9	avatar, profile, portrait frame, customization, casual game, 页签 + 头像网格 + 预览
+items	item-cards	Item Description Cards	道具说明卡列表	16:9	item list, inventory, description cards, chinese fantasy, cloud motif, 左侧页签 + 两列道具卡
+shop	shop-grid	Tabbed Shop Grid	分页商店	16:9	shop, store tabs, pricing, refresh timer, strategy game, 左侧商店页签 + 道具价签卡
+shop	shop-pavilion	Palace Shop	国风商店	16:9	shop, scroll panel, product grid, chinese fantasy, daily limit, 说明卷轴 + 双行价签商品 + 底部分店
+shop	gacha-generals	General Recruitment	武将招募	16:9	gacha, recruitment, summoning, character banner, chinese fantasy, 立绘 + 金色宝鼎 + 单抽十连
+shop	gacha-ten-results	Ten-Pull Results	十连结果	16:9	gacha, ten pull, character grid, rarity, rewards, sci-fi, 10 张角色卡 + 再来 10 次
+shop	limited-banner	Limited-Time Recruitment	限时招募活动	16:9	limited event, recruitment, gacha banner, character lineup, countdown, 群像 + 「500选10」大字 + 倒计时
+shop	capture-gacha	Insect Capture Draw	捕捉抽取	16:9	insect collection, gacha, creature capture, free draw, countdown, 普通/特殊两张大卡
+shop	value-gift	Cumulative Top-Up Rewards	累充超值赠礼	16:9	top up, reward tiers, event popup, card rpg, tengu, 红金牌坊 + 三档奖励
+shop	battle-pass-grid	Battle Pass Reward Grid	通行证奖励表	16:9	battle pass, reward track, season pass, progress bar, sci-fi, 角色 + 普通/特别两行等级奖励
+shop	first-recharge	First Top-Up Offer	首充限定	16:9	first purchase, top up, reward popup, lucky cat, card rpg, SSR 招财猫武将 + 三日奖励
+shop	one-yuan-pack	One-Yuan Purchase Pack	一元直购礼包	16:9	football manager, soccer, direct purchase, offer popup, player ratings, 球星双人 + 大字价格 + 返利%
+reward	reward-ribbon	Reward Reveal Banner	恭喜获得横幅	16:9	loot reveal, reward overlay, party game, wish results, 斜切白条 + 两行道具格
+reward	general-obtained	New General Reveal	获得名将演出	16:9	character reveal, three kingdoms, cinematic portrait, recruitment, 写实立绘 + 竖排书法名号
+reward	thirty-day-goal	30-Day Milestones	30 天目标	16:9	event milestones, objectives, progress track, reward cards, chinese fantasy, 三张目标卡 + 底部积分进度
+reward	sign-in-portrait	Seven-Day Login Board	竖屏七日签到	9:16	daily login, portrait ui, check in, seven day rewards, adventure game, 木框告示板 + 七天格
+reward	task-list	Quest List Popup	任务列表弹窗	16:9	quest log, daily missions, task rewards, refresh timer, strategy game, 成就徽章 + 任务进度条
+reward	growth-task	Hero Unlock Missions	成长任务送神将	16:9	progression quests, hero unlock, seven day event, reward milestones, three kingdoms, 大立绘 + 七日页签 + 任务行
+reward	leaderboard-podium	Leaderboard Podiums	排行榜三甲	16:9	rankings, leaderboard, podium, player stats, guilds, 五个榜单冠军站台 + 竖牌
+reward	lucky-wheel	Lucky Prize Wheel	欢乐转盘	16:9	prize wheel, spin, party game, free draw, rewards, 蓝色大转盘 + 右侧抽奖按钮
+reward	event-banner-wish	Festival Wish Event	节日祈愿活动	16:9	festival event, wish banner, party game, gacha, mascots, 群像大图 + 祈愿 1 次/10 次
+reward	seven-day-celebration	Celebration Login Rewards	庆典七日签到	16:9	daily login, celebration, seven day rewards, party game, event popup, 七张竖卡并排
+social	npc-dialogue-real	Cinematic Three Kingdoms Dialogue	写实剧情对话	16:9	npc, dialogue, three kingdoms, story, realism, 半身 NPC + 底部对话框 + 选项
+social	npc-dialogue-duo	Two-Character Story Dialogue	双人立绘对话	16:9	dialogue, character art, story, cartoon, chinese fantasy, 左右两人立绘 + 名牌对话框
+social	chat-bubble-story	Chat Bubble Story Scene	聊天气泡式剧情	16:9	chat bubbles, story, dialogue, card game, messaging, 通讯软件式对话流
+social	visual-novel-pet	Visual Novel Dialogue With a Pet	视觉小说对话	16:9	visual novel, dialogue, character portrait, pet, cat, 左下立绘 + 头像框 + 斜切对话条
+social	chat-channel	Multichannel Chat Panel	聊天频道	16:9	chat, channels, guild, messaging, fantasy, 左侧频道页签 + 头像气泡
+social	chat-social-party	Party Game Chat and Team Finder	派对游戏消息页	16:9	party game, chat, team finder, recruitment, multiplayer, 白底消息列表 + 招募栏
+social	friend-recommend	Suggested Friends Popup	推荐好友	16:9	friends, recommendations, player cards, social, popup, 两列玩家卡 + 添加按钮
+social	friend-trendy	Futuristic Friend Requests	潮流好友申请	16:9	friend requests, sci-fi, social, player list, cyan, 斜切页签 + 青色玩家条
+social	guild-home	Alliance Home Screen	联盟主页	16:9	alliance, guild, strategy, badge, dashboard, 盾形徽章 + 功能图标网格
+social	guild-city	Guild Capital City	军团主城场景	16:9	guild, city, overhead view, palace, chinese fantasy, 俯视宫殿群 + 竖牌建筑名
+system	career-profile-pc	Hero Shooter Career Overview	生涯数据页	16:9	career, player stats, profile, hero shooter, pc, 数据卡 + 右侧英雄立绘
+system	player-info-3d	Tiny Adventurer Profile	角色信息页	16:9	player profile, 3d character, gear, stats, adventure, 3D 角色 + 装备列 + 属性卡
+system	player-card-anime	Dress-Up Game Profile Card	个人名片	16:9	profile card, anime, dress up, character art, social, 大立绘 + 头衔 + 自我介绍
+system	mailbox-scroll	Scroll-Style Mailbox	邮件	16:9	inbox, mail, scroll, rewards, attachments, 左侧邮件条 + 右侧正文与附件
+system	mailbox-cartoon	Cartoon Fantasy Mailbox	卡通邮件	16:9	inbox, mail, fantasy, rewards, attachments, 左侧页签 + 邮件卡 + 攻略正文
+system	character-sheet-real	Survival Character Sheet	写实角色信息	16:9	character sheet, survival, equipment, stats, post-apocalyptic, 装备栏 + 角色 + 状态条
+system	settings-party	Party Game Graphics Settings	画质设置	16:9	graphics, settings, quality presets, party game, toggles, 四档画质缩略图 + 分段开关
+system	settings-tactical	Tactical Game Settings	战术游戏设置	16:9	settings, tactical, survival, segmented controls, account, 开关分段 + 右侧分类 + 账号栏
+system	pause-arc-menu	Curved Pause Menu	弧形暂停菜单	16:9	pause menu, adventure, console, narrative, sunset, 弧线串起的英文菜单
+system	pause-chapter	Chapter Pause Screen	章节暂停	16:9	pause menu, card rpg, chapter, objectives, battle, 黑白「暂停」大字 + 关卡目标
+asset-gui	gui-button-kit	Multicolor Button Kit	多色按钮套件	16:9	buttons, gui kit, toggle, switch, icons, pressed state, 按键, 按钮, 开关, 6 色圆角按钮 + 胶囊按钮 + 图标按钮
+asset-gui	gui-title-ribbons	Title Ribbons and Rarity Tags	标题横幅与稀有度标签	16:9	ribbons, banners, rarity tags, title panels, battle pass, 5 色丝带横幅 + 标题面板 + 稀有度签
+asset-gui	gui-popup-frames	Popup and Panel Frames	弹窗与面板框	16:9	popup, panel frames, nine-slice, tooltip, dialog, tabs, 九宫格, 九切片, 弹窗底板, 空白大弹窗、确认框、提示气泡、列表条
+asset-gui	gui-hud-bars	Progress Bars and HUD Kit	进度条与 HUD	16:9	hud, health bar, experience bar, slider, progress bar, currency, hp, xp, 血条, 经验条, 生命值, 血量, 进度条, 血条、经验条、加载条、滑块、货币栏
+asset-gui	gui-avatar-frames	Seasonal Avatar Frames	头像框	16:9	avatar frames, portrait, rarity, holiday, profile, 8 种稀有度/节日头像框
+asset-gui	gui-card-frames	Character Card Frames	角色卡牌框	16:9	card frames, collectible cards, rarity, stars, portrait, 3 种卡形 × 5 种稀有度
+asset-gui	gui-shop-cards	Shop Currency Bundle Cards	商城礼包卡	16:9	shop, store cards, bundles, diamonds, coins, discounts, 钻石/金币 6 档商品卡 + 折扣角标
+asset-gui	gui-daily-spin	Daily Prize Wheel Components	每日转盘组件	16:9	daily spin, prize wheel, rewards, pointer, buttons, 8 格转盘、指针、抽奖按钮拆分
+asset-gui	gui-battle-pass-kit	Battle Pass Components	通行证组件	16:9	battle pass, reward slots, level progression, free tier, premium tier, 免费/高级奖励格、等级节点、锁与已领取
+asset-gui	gui-combat-lettering	Combat Callout Lettering	战斗提示艺术字	16:9	combat text, lettering, victory, critical hit, kill streak, countdown, 胜利、失败、暴击、连杀等独立大字
+asset-icons	icons-casual-items	Casual Game Essentials	休闲游戏通用图标	16:9	casual game, icons, coins, treasure, items, rewards, 三消, 道具图标, 通用图标, 金币钻石宝箱等 20 个常用图标
+asset-icons	icons-main-menu	RPG Main Menu Icons	主菜单功能图标	16:9	main menu, navigation, icons, rpg, inventory, quests, 英雄、技能、背包、商城等 8 个入口
+asset-icons	icons-picto-white	White Silhouette Icon Set	白色剪影图标	16:9	silhouettes, monochrome, pictograms, flat icons, game ui, 60 个单色扁平图标
+asset-icons	icons-skills	Skill Icons	技能图标	16:9	skill icons, rpg, abilities, spells, magic, roguelike, ability icons, 法术, 魔法, 肉鸽, 技能图标, 法术图标, 16 个方框技能图标
+asset-icons	icons-stats-buffs	Stat and Status Effect Icons	属性与增益图标	16:9	stats, buffs, debuffs, status effects, attributes, rpg, 攻防血速暴击等 24 个小图标
+asset-icons	icons-weapon-tiers	Weapon and Equipment Tiers	武器装备分级图标	16:9	equipment, rarity, weapon icons, rpg, upgrades, 剑斧锤盾 × 木石铜金符文 5 档
+asset-icons	icons-chest-tiers	Treasure Chest Tiers and Opening States	宝箱分级与开启状态	16:9	treasure chests, loot, rewards, rarity, open states, 木/银/金/特殊宝箱 × 关/开/开+光效
+asset-icons	icons-currency-piles	Currency Pile Tiers	货币堆叠分档	16:9	currency, coins, diamonds, bundles, shop, tiers, 金币与钻石从一小撮到一大堆 6 档
+asset-icons	icons-resources	Gathering and Crafting Resources	采集资源图标	16:9	crafting, resource icons, gathering, farming, materials, survival, 木材矿石作物鱼肉等 24 个
+asset-icons	icons-league-ranks	Competitive Rank Badges	段位徽章	16:9	rank badges, league, competitive, tiers, stars, emblems, 青铜到传奇 7 档 + 星级
+asset-characters	chars-chibi-party	Chibi Adventuring Party	Q版冒险者小队	16:9	chibi, rpg, party, classes, character sheet, 8 个职业 Q 版角色
+asset-characters	chars-pets	Pet Companions and Projectiles	萌宠伙伴与弹道	16:9	pets, companions, projectiles, cartoon, character sheet, 12 只宠物各配一个专属投射物
+asset-characters	chars-enemy-wave	Enemy Wave Lineup	小怪兵团	16:9	mobs, monsters, enemy sprites, roguelike, 20 个关卡敌人
+asset-characters	chars-bosses	Five Monster Bosses	Boss 怪物	16:9	bosses, monsters, fantasy, side view, 5 个大体型 Boss
+asset-characters	chars-undead	Zombie Horde	末日丧尸	16:9	zombies, undead, post-apocalyptic, side view, 7 个丧尸单位，暗色写实
+asset-characters	chars-top-view	Top-Down Characters and Skins	俯视角角色	16:9	top-down, skins, character sheet, palette swaps, 俯视, 俯视角, 换皮, top down, 8 个角色 × 4 套皮肤
+asset-characters	chars-modular-parts	Mix-and-Match Character Parts	角色换装部件	16:9	modular, dress up, character creator, chibi, customization, 头发眼睛头盔盔甲武器分格
+asset-characters	chars-action-poses	Eight Character Poses	角色动作分解	16:9	poses, animation reference, chibi, sprite sheet, 雪碧图, 动作表, 精灵图, sprite poses, 同一角色 8 个动作姿势
+asset-characters	chars-spaceships	Top-Down Space Fleet	太空战机	16:9	spaceships, space shooter, top-down, skins, 10 架战机 × 3 种配色
+asset-characters	chars-pixel-monsters	Pixel RPG Bestiary	像素怪物图鉴	16:9	pixel art, monsters, bestiary, rpg, 32x32, 32×32 像素怪 30 个
+asset-scenes	scene-town-buildings	Town Building Upgrades	城镇建筑升级	16:9	isometric, city builder, upgrades, buildings, 模拟经营, 主城, 城建, 等距建筑, 城堡市场神殿 × 3 个升级阶段
+asset-scenes	scene-sidescroll-stage	Side-Scrolling Forest Stage	横版关卡背景	16:9	platformer, side scroller, background, forest, parallax, 分层森林战斗场景
+asset-scenes	scene-age-stages	Six Eras of Battlefields	时代战场 6 连	16:9	side view, eras, strategy, battlefield, fortresses, 石器到未来 6 个侧视战场
+asset-scenes	scene-terrain-tiles	Top-Down Terrain Tiles	俯视地形瓦片	16:9	tileset, tilemap, top-down, terrain, seamless, 地形拼接, 地图块, 瓦片地图, 草地沙地雪地岩浆水面瓦片
+asset-scenes	scene-village-map	Forest Village Map	俯视森林村庄	16:9	village, top-down, map, forest, tilemap, 小村庄俯视地图
+asset-scenes	scene-nature-props	Seasonal Nature Props	自然场景小物件	16:9	environment, foliage, seasons, props, biomes, 树石灌木花草 × 四季主题
+asset-scenes	scene-fortress-sides	Side-View Fortresses	侧视要塞与城门	16:9	bases, fortress, side view, tower defense, 敌我双方要塞 6 种
+asset-scenes	scene-platform-tiles	Platformer Level Tiles	横版平台地块	16:9	platformer, tileset, side scroller, dungeon, platforms, 横版地块, 跳台, 平台跳跃, tilemap, 草地石块冰面浮空平台
+asset-scenes	scene-lowpoly-island	Low-Poly Floating Island	3D 低模海岛	16:9	low poly, island, diorama, 3d, lighthouse, 灯塔码头小岛模型
+asset-scenes	scene-lowpoly-village	Low-Poly Cat Village	3D 低模主题村庄	16:9	low poly, village, cats, buildings, props, 猫咪主题房屋与摆件
+asset-props	props-3d-game-icons	3D Game Icons	3D 游戏图标	16:9	low poly, icons, collectibles, 3d, 20 个立体渲染通用图标
+asset-props	props-3d-weapons	Fantasy Gear Rarities	3D 低模奇幻武器	16:9	fantasy, loot, rarity tiers, low poly, rpg, 剑斧弓杖矛锤魔杖 × 3 档
+asset-props	props-3d-food	Cute 3D Food Set	3D 可爱食物	16:9	low poly, food, restaurant, cooking, 3d, 20 个圆润食物模型
+asset-props	props-3d-animal-heads	3D Animal Avatars	3D 动物头像	16:9	animals, avatars, low poly, cute, heads, 20 个萌系动物头部模型
+asset-props	props-3d-survival	Survival Inventory	3D 生存道具	16:9	survival, inventory, camping, low poly, props, 工具枪械医疗罐头 24 件
+asset-props	props-3d-rpg	3D RPG Inventory	3D RPG 道具	16:9	rpg, inventory, low poly, loot, potions, 药水卷轴灯笼锁宝箱 24 件
+asset-props	props-3d-scifi-guns	Sci-Fi Blaster Skins	3D 科幻枪械	16:9	sci-fi, skins, low poly, blasters, side view, 手枪步枪狙击霰弹 × 配色
+asset-props	props-3d-mart	Supermarket Goods	3D 超市商品	16:9	shopping, retail, groceries, low poly, store, 饮料零食生鲜货架商品
+asset-props	props-3d-medieval	Medieval Village Props	3D 中世纪场景道具	16:9	medieval, village, environment, low poly, props, 木桶木箱推车摊位等
+asset-props	props-3d-beach	Beach Resort Props	3D 海滩道具	16:9	beach, summer, resort, low poly, props, 躺椅遮阳伞冲浪板游泳圈
+asset-vfx	vfx-hit-impacts	Hit Sparks and Slash Arcs	打击特效	16:9	vfx, impact, slash, hit sparks, critical hit, 刀光、打击火花、冲击星
+asset-vfx	vfx-explosion-frames	Explosion Sprite Sequences	爆炸序列帧	16:9	vfx, explosion, sprite sheet, animation, frames, 帧动画, 序列帧, 雪碧图, 爆炸特效, 6 帧卡通爆炸
+asset-vfx	vfx-magic-circles	Eight Magic Circles	魔法阵	16:9	vfx, magic circles, runes, spell, top-down, 8 种颜色符文法阵
+asset-vfx	vfx-elements	Elemental Spell Bursts	元素爆发特效	16:9	vfx, elements, skills, spells, magic, 火冰雷毒圣暗 6 种
+asset-vfx	vfx-buff-auras	Buff Auras and Shields	增益光环	16:9	vfx, buffs, shield, aura, level up, 脚下光环、护盾泡、上升光柱
+asset-vfx	vfx-projectiles	Projectile Trails	弹道投射物	16:9	vfx, projectiles, trails, magic, particles, 火球箭矢能量球激光
+asset-vfx	vfx-pickups	Pickups and Rewards	拾取与奖励闪光	16:9	vfx, rewards, pickups, loot, particles, 金币爆开、星光、升级光圈
+asset-vfx	vfx-ui-shine	UI Glow Overlays	UI 光效	16:9	ui, vfx, glow, overlay, shine, 放射光芒、扫光、徽章光晕
+asset-vfx	vfx-smoke-dust	Smoke, Dust and Speed Lines	烟尘与气流	16:9	vfx, smoke, dust, speed lines, movement, 脚步尘土、烟雾团、冲刺气流
+asset-vfx	vfx-heal-portal	Healing and Teleport Effects	治疗与传送门	16:9	vfx, healing, teleport, portal, magic, 治疗粒子、传送门、传送光束

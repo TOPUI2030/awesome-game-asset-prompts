@@ -1,0 +1,4 @@
+interface:
+  display_name: "Mochu Game Assets"
+  short_description: "Adapt bilingual game UI and asset prompts"
+  default_prompt: "Use $mochu-game-assets to plan a portrait roguelike upgrade screen and matching skill icons."
