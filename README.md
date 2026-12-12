@@ -4,6 +4,8 @@
 
 **160 image prompts in English and Chinese** from [Mochu AI · 魔触AI](https://www.mochu.art/?utm_source=github&utm_medium=referral&utm_campaign=game_asset_prompts&utm_content=brand-en), a game art creation platform. Explore 100 game screens and 60 asset prompts, from a single login screen to a sheet of upgradeable buildings. Click an example to get its prompt.
 
+**[Browse all 160 thumbnails on Mochu AI →](https://www.mochu.art/prompt-library.html?utm_source=github&utm_medium=referral&utm_campaign=game_asset_prompts&utm_content=gallery-en)**
+
 | [![Chibi adventurers](previews/chars-chibi-party.webp)](prompts/asset-characters.md#chars-chibi-party)<br>[Chibi adventurers](prompts/asset-characters.md#chars-chibi-party) | [![Town upgrades](previews/scene-town-buildings.webp)](prompts/asset-scenes.md#scene-town-buildings)<br>[Town upgrades](prompts/asset-scenes.md#scene-town-buildings) | [![Casual game icons](previews/icons-casual-items.webp)](prompts/asset-icons.md#icons-casual-items)<br>[Casual game icons](prompts/asset-icons.md#icons-casual-items) |
 | :---: | :---: | :---: |
 | [![Tactical RPG](previews/grid-srpg.webp)](prompts/battle.md#grid-srpg)<br>[Tactical RPG](prompts/battle.md#grid-srpg) | [![UI buttons](previews/gui-button-kit.webp)](prompts/asset-gui.md#gui-button-kit)<br>[UI buttons](prompts/asset-gui.md#gui-button-kit) | [![Spell effects](previews/vfx-elements.webp)](prompts/asset-vfx.md#vfx-elements)<br>[Spell effects](prompts/asset-vfx.md#vfx-elements) |
@@ -22,7 +24,7 @@ Pick a shared palette and camera angle before combining templates. For a portrai
 2. Set the aspect ratio in your image tool. Each entry lists the style used for its example. Generated layouts, text and item counts can vary.
 3. Choose **View this template on Mochu AI** under a prompt, or try [Skill Icons](https://www.mochu.art/prompts/icons-skills?utm_source=github&utm_medium=referral&utm_campaign=game_asset_prompts&utm_content=icons-skills). You can preview and copy without signing in. Select **使用模板** to sign in and load the original Chinese prompt in the editor. For English or a customized version, paste your own text there.
 
-The gallery includes **158 illustrated entries and 2 text-only entries**. Tap a thumbnail in a category to inspect the larger preview. Treat the images as visual references. Check backgrounds and seams before slicing. 3D entries describe rendered views.
+Each category has a thumbnail index. Select an image to jump to the prompt, then select the preview to enlarge it. **158 previews are included in the repository. The other 2 load from Mochu AI and require an internet connection.** Treat the images as visual references. Check backgrounds and seams before slicing. 3D entries describe rendered views.
 
 ### 60 asset prompts
 

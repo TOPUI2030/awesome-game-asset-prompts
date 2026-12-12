@@ -4,6 +4,8 @@
 
 [魔触 AI](https://www.mochu.art/?utm_source=github&utm_medium=referral&utm_campaign=game_asset_prompts&utm_content=brand-zh) 整理了 **160 条中英双语提示词**，涵盖 100 个游戏界面和 60 个游戏资产制作需求。点图就能查看完整提示词、画幅和示例画风。
 
+**[在魔触 AI 浏览全部 160 张缩略图 →](https://www.mochu.art/prompt-library.html?utm_source=github&utm_medium=referral&utm_campaign=game_asset_prompts&utm_content=gallery-zh)**
+
 | [![Q 版冒险者小队](previews/chars-chibi-party.webp)](prompts/asset-characters.md#chars-chibi-party)<br>[Q 版冒险者小队](prompts/asset-characters.md#chars-chibi-party) | [![城镇建筑升级](previews/scene-town-buildings.webp)](prompts/asset-scenes.md#scene-town-buildings)<br>[城镇建筑升级](prompts/asset-scenes.md#scene-town-buildings) | [![休闲游戏通用图标](previews/icons-casual-items.webp)](prompts/asset-icons.md#icons-casual-items)<br>[休闲游戏通用图标](prompts/asset-icons.md#icons-casual-items) |
 | :---: | :---: | :---: |
 | [![格子战棋战斗](previews/grid-srpg.webp)](prompts/battle.md#grid-srpg)<br>[格子战棋战斗](prompts/battle.md#grid-srpg) | [![多色按钮套件](previews/gui-button-kit.webp)](prompts/asset-gui.md#gui-button-kit)<br>[多色按钮套件](prompts/asset-gui.md#gui-button-kit) | [![元素技能特效](previews/vfx-elements.webp)](prompts/asset-vfx.md#vfx-elements)<br>[元素技能特效](prompts/asset-vfx.md#vfx-elements) |
@@ -22,7 +24,7 @@
 2. 在生图工具里设置画幅。每条都附有示例画风，实际生成的文字、排版和数量可能有差异。
 3. 点提示词下方的「在魔触查看此模板」直达详情页，例如[技能图标](https://www.mochu.art/prompts/icons-skills?utm_source=github&utm_medium=referral&utm_campaign=game_asset_prompts&utm_content=icons-skills)。预览和「复制提示词」都无需登录。点「使用模板」时再登录，编辑器会载入中文原文。要用英文版或改写稿，请自行粘贴到编辑器。
 
-**158 条附有预览图，另有 2 条纯文字模板。** 点击分类内的缩略图可看大图。示例图片仅供参考。素材表切图前需检查背景和接缝，3D 类提示词用于制作渲染效果图。
+每个分类都有缩略图目录。点击缩略图跳到对应提示词，再点示例图查看大图。**仓库收录了 158 组预览图，另 2 张由魔触 AI 官网提供，仅供在线预览。**示例图片仅供参考。素材表切图前需检查背景和接缝，3D 类提示词用于制作渲染效果图。
 
 ### 60 条游戏资产
 
