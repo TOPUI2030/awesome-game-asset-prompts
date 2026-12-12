@@ -2,24 +2,24 @@
 
 # 3D prop renders · 3D 道具
 
-Click a thumbnail to enlarge it. Each **View this template** link opens the matching Mochu AI page. Preview and copy without signing in. Select **使用模板** to sign in and load the original Chinese prompt. Paste any translation or edits into the editor.
+Click a thumbnail in the index to jump to the prompt. Click the image there for a larger view. Each **View this template** link opens the matching Mochu AI page. Preview and copy without signing in. Select **使用模板** to sign in and load the original Chinese prompt. Paste any translation or edits into the editor.
 
-点击缩略图可看大图。每条下方的「在魔触查看此模板」直达详情页，免登录即可预览、复制。点「使用模板」时再登录，编辑器会载入中文原文。英文版或改写稿请自行粘贴。
+点击目录缩略图可跳到对应提示词，再点示例图查看大图。每条下方的「在魔触查看此模板」直达详情页，免登录即可预览、复制。点「使用模板」时再登录，编辑器会载入中文原文。英文版或改写稿请自行粘贴。
 
 <a name="templates"></a>
 
-| Template | 模板 | Ratio |
-| --- | --- | --- |
-| [3D Game Icons](#props-3d-game-icons) | [3D 游戏图标](#props-3d-game-icons) | 16:9 |
-| [Fantasy Gear Rarities](#props-3d-weapons) | [3D 低模奇幻武器](#props-3d-weapons) | 16:9 |
-| [Cute 3D Food Set](#props-3d-food) | [3D 可爱食物](#props-3d-food) | 16:9 |
-| [3D Animal Avatars](#props-3d-animal-heads) | [3D 动物头像](#props-3d-animal-heads) | 16:9 |
-| [Survival Inventory](#props-3d-survival) | [3D 生存道具](#props-3d-survival) | 16:9 |
-| [3D RPG Inventory](#props-3d-rpg) | [3D RPG 道具](#props-3d-rpg) | 16:9 |
-| [Sci-Fi Blaster Skins](#props-3d-scifi-guns) | [3D 科幻枪械](#props-3d-scifi-guns) | 16:9 |
-| [Supermarket Goods](#props-3d-mart) | [3D 超市商品](#props-3d-mart) | 16:9 |
-| [Medieval Village Props](#props-3d-medieval) | [3D 中世纪场景道具](#props-3d-medieval) | 16:9 |
-| [Beach Resort Props](#props-3d-beach) | [3D 海滩道具](#props-3d-beach) | 16:9 |
+| Preview · 预览 | Template · 模板 | Ratio |
+| :---: | --- | :---: |
+| [<img src="../previews/props-3d-game-icons.webp" width="160" alt="3D Game Icons · 3D 游戏图标">](#props-3d-game-icons) | [3D Game Icons](#props-3d-game-icons)<br>[3D 游戏图标](#props-3d-game-icons) | 16:9 |
+| [<img src="../previews/props-3d-weapons.webp" width="160" alt="Fantasy Gear Rarities · 3D 低模奇幻武器">](#props-3d-weapons) | [Fantasy Gear Rarities](#props-3d-weapons)<br>[3D 低模奇幻武器](#props-3d-weapons) | 16:9 |
+| [<img src="../previews/props-3d-food.webp" width="160" alt="Cute 3D Food Set · 3D 可爱食物">](#props-3d-food) | [Cute 3D Food Set](#props-3d-food)<br>[3D 可爱食物](#props-3d-food) | 16:9 |
+| [<img src="../previews/props-3d-animal-heads.webp" width="160" alt="3D Animal Avatars · 3D 动物头像">](#props-3d-animal-heads) | [3D Animal Avatars](#props-3d-animal-heads)<br>[3D 动物头像](#props-3d-animal-heads) | 16:9 |
+| [<img src="../previews/props-3d-survival.webp" width="160" alt="Survival Inventory · 3D 生存道具">](#props-3d-survival) | [Survival Inventory](#props-3d-survival)<br>[3D 生存道具](#props-3d-survival) | 16:9 |
+| [<img src="../previews/props-3d-rpg.webp" width="160" alt="3D RPG Inventory · 3D RPG 道具">](#props-3d-rpg) | [3D RPG Inventory](#props-3d-rpg)<br>[3D RPG 道具](#props-3d-rpg) | 16:9 |
+| [<img src="../previews/props-3d-scifi-guns.webp" width="160" alt="Sci-Fi Blaster Skins · 3D 科幻枪械">](#props-3d-scifi-guns) | [Sci-Fi Blaster Skins](#props-3d-scifi-guns)<br>[3D 科幻枪械](#props-3d-scifi-guns) | 16:9 |
+| [<img src="../previews/props-3d-mart.webp" width="160" alt="Supermarket Goods · 3D 超市商品">](#props-3d-mart) | [Supermarket Goods](#props-3d-mart)<br>[3D 超市商品](#props-3d-mart) | 16:9 |
+| [<img src="../previews/props-3d-medieval.webp" width="160" alt="Medieval Village Props · 3D 中世纪场景道具">](#props-3d-medieval) | [Medieval Village Props](#props-3d-medieval)<br>[3D 中世纪场景道具](#props-3d-medieval) | 16:9 |
+| [<img src="../previews/props-3d-beach.webp" width="160" alt="Beach Resort Props · 3D 海滩道具">](#props-3d-beach) | [Beach Resort Props](#props-3d-beach)<br>[3D 海滩道具](#props-3d-beach) | 16:9 |
 
 <a name="props-3d-game-icons"></a>
 ## 3D Game Icons · 3D 游戏图标

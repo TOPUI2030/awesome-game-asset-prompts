@@ -2,24 +2,24 @@
 
 # Shop & gacha · 商城与抽卡
 
-Click a thumbnail to enlarge it. Each **View this template** link opens the matching Mochu AI page. Preview and copy without signing in. Select **使用模板** to sign in and load the original Chinese prompt. Paste any translation or edits into the editor.
+Click a thumbnail in the index to jump to the prompt. Click the image there for a larger view. Each **View this template** link opens the matching Mochu AI page. Preview and copy without signing in. Select **使用模板** to sign in and load the original Chinese prompt. Paste any translation or edits into the editor.
 
-点击缩略图可看大图。每条下方的「在魔触查看此模板」直达详情页，免登录即可预览、复制。点「使用模板」时再登录，编辑器会载入中文原文。英文版或改写稿请自行粘贴。
+点击目录缩略图可跳到对应提示词，再点示例图查看大图。每条下方的「在魔触查看此模板」直达详情页，免登录即可预览、复制。点「使用模板」时再登录，编辑器会载入中文原文。英文版或改写稿请自行粘贴。
 
 <a name="templates"></a>
 
-| Template | 模板 | Ratio |
-| --- | --- | --- |
-| [Tabbed Shop Grid](#shop-grid) | [分页商店](#shop-grid) | 16:9 |
-| [Palace Shop](#shop-pavilion) | [国风商店](#shop-pavilion) | 16:9 |
-| [General Recruitment](#gacha-generals) | [武将招募](#gacha-generals) | 16:9 |
-| [Ten-Pull Results](#gacha-ten-results) | [十连结果](#gacha-ten-results) | 16:9 |
-| [Limited-Time Recruitment](#limited-banner) | [限时招募活动](#limited-banner) | 16:9 |
-| [Insect Capture Draw](#capture-gacha) | [捕捉抽取](#capture-gacha) | 16:9 |
-| [Cumulative Top-Up Rewards](#value-gift) | [累充超值赠礼](#value-gift) | 16:9 |
-| [Battle Pass Reward Grid](#battle-pass-grid) | [通行证奖励表](#battle-pass-grid) | 16:9 |
-| [First Top-Up Offer](#first-recharge) | [首充限定](#first-recharge) | 16:9 |
-| [One-Yuan Purchase Pack](#one-yuan-pack) | [一元直购礼包](#one-yuan-pack) | 16:9 |
+| Preview · 预览 | Template · 模板 | Ratio |
+| :---: | --- | :---: |
+| [<img src="../previews/shop-grid.webp" width="160" alt="Tabbed Shop Grid · 分页商店">](#shop-grid) | [Tabbed Shop Grid](#shop-grid)<br>[分页商店](#shop-grid) | 16:9 |
+| [<img src="../previews/shop-pavilion.webp" width="160" alt="Palace Shop · 国风商店">](#shop-pavilion) | [Palace Shop](#shop-pavilion)<br>[国风商店](#shop-pavilion) | 16:9 |
+| [<img src="../previews/gacha-generals.webp" width="160" alt="General Recruitment · 武将招募">](#gacha-generals) | [General Recruitment](#gacha-generals)<br>[武将招募](#gacha-generals) | 16:9 |
+| [<img src="../previews/gacha-ten-results.webp" width="160" alt="Ten-Pull Results · 十连结果">](#gacha-ten-results) | [Ten-Pull Results](#gacha-ten-results)<br>[十连结果](#gacha-ten-results) | 16:9 |
+| [<img src="../previews/limited-banner.webp" width="160" alt="Limited-Time Recruitment · 限时招募活动">](#limited-banner) | [Limited-Time Recruitment](#limited-banner)<br>[限时招募活动](#limited-banner) | 16:9 |
+| [<img src="../previews/capture-gacha.webp" width="160" alt="Insect Capture Draw · 捕捉抽取">](#capture-gacha) | [Insect Capture Draw](#capture-gacha)<br>[捕捉抽取](#capture-gacha) | 16:9 |
+| [<img src="../previews/value-gift.webp" width="160" alt="Cumulative Top-Up Rewards · 累充超值赠礼">](#value-gift) | [Cumulative Top-Up Rewards](#value-gift)<br>[累充超值赠礼](#value-gift) | 16:9 |
+| [<img src="../previews/battle-pass-grid.webp" width="160" alt="Battle Pass Reward Grid · 通行证奖励表">](#battle-pass-grid) | [Battle Pass Reward Grid](#battle-pass-grid)<br>[通行证奖励表](#battle-pass-grid) | 16:9 |
+| [<img src="../previews/first-recharge.webp" width="160" alt="First Top-Up Offer · 首充限定">](#first-recharge) | [First Top-Up Offer](#first-recharge)<br>[首充限定](#first-recharge) | 16:9 |
+| [<img src="https://www.mochu.art/media/style-prompt-library/one-yuan-pack.webp" width="160" alt="One-Yuan Purchase Pack · 一元直购礼包">](#one-yuan-pack) | [One-Yuan Purchase Pack](#one-yuan-pack)<br>[一元直购礼包](#one-yuan-pack) | 16:9 |
 
 <a name="shop-grid"></a>
 ## Tabbed Shop Grid · 分页商店
@@ -346,7 +346,9 @@ right.
 
 **16:9**　Red and black pop art · 红黑潮流波普　/　`one-yuan-pack`
 
-> Text-only template · 本条仅提供提示词
+[![One-Yuan Purchase Pack · 一元直购礼包](https://www.mochu.art/media/style-prompt-library/one-yuan-pack.webp)](https://www.mochu.art/prompts/one-yuan-pack?utm_source=github&utm_medium=referral&utm_campaign=game_asset_prompts&utm_content=one-yuan-pack)
+
+*Online preview only · 此图仅供在线预览*
 
 **English**
 

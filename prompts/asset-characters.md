@@ -2,26 +2,26 @@
 
 # Characters · 角色素材
 
-Click a thumbnail to enlarge it. Each **View this template** link opens the matching Mochu AI page. Preview and copy without signing in. Select **使用模板** to sign in and load the original Chinese prompt. Paste any translation or edits into the editor.
+Click a thumbnail in the index to jump to the prompt. Click the image there for a larger view. Each **View this template** link opens the matching Mochu AI page. Preview and copy without signing in. Select **使用模板** to sign in and load the original Chinese prompt. Paste any translation or edits into the editor.
 
-点击缩略图可看大图。每条下方的「在魔触查看此模板」直达详情页，免登录即可预览、复制。点「使用模板」时再登录，编辑器会载入中文原文。英文版或改写稿请自行粘贴。
+点击目录缩略图可跳到对应提示词，再点示例图查看大图。每条下方的「在魔触查看此模板」直达详情页，免登录即可预览、复制。点「使用模板」时再登录，编辑器会载入中文原文。英文版或改写稿请自行粘贴。
 
 [Mochu guide · Split a single portrait into PSD layers / 拆分单张角色立绘](https://www.mochu.art/guides/character-psd.html)
 
 <a name="templates"></a>
 
-| Template | 模板 | Ratio |
-| --- | --- | --- |
-| [Chibi Adventuring Party](#chars-chibi-party) | [Q版冒险者小队](#chars-chibi-party) | 16:9 |
-| [Pet Companions and Projectiles](#chars-pets) | [萌宠伙伴与弹道](#chars-pets) | 16:9 |
-| [Enemy Wave Lineup](#chars-enemy-wave) | [小怪兵团](#chars-enemy-wave) | 16:9 |
-| [Five Monster Bosses](#chars-bosses) | [Boss 怪物](#chars-bosses) | 16:9 |
-| [Zombie Horde](#chars-undead) | [末日丧尸](#chars-undead) | 16:9 |
-| [Top-Down Characters and Skins](#chars-top-view) | [俯视角角色](#chars-top-view) | 16:9 |
-| [Mix-and-Match Character Parts](#chars-modular-parts) | [角色换装部件](#chars-modular-parts) | 16:9 |
-| [Eight Character Poses](#chars-action-poses) | [角色动作分解](#chars-action-poses) | 16:9 |
-| [Top-Down Space Fleet](#chars-spaceships) | [太空战机](#chars-spaceships) | 16:9 |
-| [Pixel RPG Bestiary](#chars-pixel-monsters) | [像素怪物图鉴](#chars-pixel-monsters) | 16:9 |
+| Preview · 预览 | Template · 模板 | Ratio |
+| :---: | --- | :---: |
+| [<img src="../previews/chars-chibi-party.webp" width="160" alt="Chibi Adventuring Party · Q版冒险者小队">](#chars-chibi-party) | [Chibi Adventuring Party](#chars-chibi-party)<br>[Q版冒险者小队](#chars-chibi-party) | 16:9 |
+| [<img src="../previews/chars-pets.webp" width="160" alt="Pet Companions and Projectiles · 萌宠伙伴与弹道">](#chars-pets) | [Pet Companions and Projectiles](#chars-pets)<br>[萌宠伙伴与弹道](#chars-pets) | 16:9 |
+| [<img src="../previews/chars-enemy-wave.webp" width="160" alt="Enemy Wave Lineup · 小怪兵团">](#chars-enemy-wave) | [Enemy Wave Lineup](#chars-enemy-wave)<br>[小怪兵团](#chars-enemy-wave) | 16:9 |
+| [<img src="../previews/chars-bosses.webp" width="160" alt="Five Monster Bosses · Boss 怪物">](#chars-bosses) | [Five Monster Bosses](#chars-bosses)<br>[Boss 怪物](#chars-bosses) | 16:9 |
+| [<img src="../previews/chars-undead.webp" width="160" alt="Zombie Horde · 末日丧尸">](#chars-undead) | [Zombie Horde](#chars-undead)<br>[末日丧尸](#chars-undead) | 16:9 |
+| [<img src="../previews/chars-top-view.webp" width="160" alt="Top-Down Characters and Skins · 俯视角角色">](#chars-top-view) | [Top-Down Characters and Skins](#chars-top-view)<br>[俯视角角色](#chars-top-view) | 16:9 |
+| [<img src="../previews/chars-modular-parts.webp" width="160" alt="Mix-and-Match Character Parts · 角色换装部件">](#chars-modular-parts) | [Mix-and-Match Character Parts](#chars-modular-parts)<br>[角色换装部件](#chars-modular-parts) | 16:9 |
+| [<img src="../previews/chars-action-poses.webp" width="160" alt="Eight Character Poses · 角色动作分解">](#chars-action-poses) | [Eight Character Poses](#chars-action-poses)<br>[角色动作分解](#chars-action-poses) | 16:9 |
+| [<img src="../previews/chars-spaceships.webp" width="160" alt="Top-Down Space Fleet · 太空战机">](#chars-spaceships) | [Top-Down Space Fleet](#chars-spaceships)<br>[太空战机](#chars-spaceships) | 16:9 |
+| [<img src="../previews/chars-pixel-monsters.webp" width="160" alt="Pixel RPG Bestiary · 像素怪物图鉴">](#chars-pixel-monsters) | [Pixel RPG Bestiary](#chars-pixel-monsters)<br>[像素怪物图鉴](#chars-pixel-monsters) | 16:9 |
 
 <a name="chars-chibi-party"></a>
 ## Chibi Adventuring Party · Q版冒险者小队

@@ -2,24 +2,24 @@
 
 # GUI kits · GUI 套件
 
-Click a thumbnail to enlarge it. Each **View this template** link opens the matching Mochu AI page. Preview and copy without signing in. Select **使用模板** to sign in and load the original Chinese prompt. Paste any translation or edits into the editor.
+Click a thumbnail in the index to jump to the prompt. Click the image there for a larger view. Each **View this template** link opens the matching Mochu AI page. Preview and copy without signing in. Select **使用模板** to sign in and load the original Chinese prompt. Paste any translation or edits into the editor.
 
-点击缩略图可看大图。每条下方的「在魔触查看此模板」直达详情页，免登录即可预览、复制。点「使用模板」时再登录，编辑器会载入中文原文。英文版或改写稿请自行粘贴。
+点击目录缩略图可跳到对应提示词，再点示例图查看大图。每条下方的「在魔触查看此模板」直达详情页，免登录即可预览、复制。点「使用模板」时再登录，编辑器会载入中文原文。英文版或改写稿请自行粘贴。
 
 <a name="templates"></a>
 
-| Template | 模板 | Ratio |
-| --- | --- | --- |
-| [Multicolor Button Kit](#gui-button-kit) | [多色按钮套件](#gui-button-kit) | 16:9 |
-| [Title Ribbons and Rarity Tags](#gui-title-ribbons) | [标题横幅与稀有度标签](#gui-title-ribbons) | 16:9 |
-| [Popup and Panel Frames](#gui-popup-frames) | [弹窗与面板框](#gui-popup-frames) | 16:9 |
-| [Progress Bars and HUD Kit](#gui-hud-bars) | [进度条与 HUD](#gui-hud-bars) | 16:9 |
-| [Seasonal Avatar Frames](#gui-avatar-frames) | [头像框](#gui-avatar-frames) | 16:9 |
-| [Character Card Frames](#gui-card-frames) | [角色卡牌框](#gui-card-frames) | 16:9 |
-| [Shop Currency Bundle Cards](#gui-shop-cards) | [商城礼包卡](#gui-shop-cards) | 16:9 |
-| [Daily Prize Wheel Components](#gui-daily-spin) | [每日转盘组件](#gui-daily-spin) | 16:9 |
-| [Battle Pass Components](#gui-battle-pass-kit) | [通行证组件](#gui-battle-pass-kit) | 16:9 |
-| [Combat Callout Lettering](#gui-combat-lettering) | [战斗提示艺术字](#gui-combat-lettering) | 16:9 |
+| Preview · 预览 | Template · 模板 | Ratio |
+| :---: | --- | :---: |
+| [<img src="../previews/gui-button-kit.webp" width="160" alt="Multicolor Button Kit · 多色按钮套件">](#gui-button-kit) | [Multicolor Button Kit](#gui-button-kit)<br>[多色按钮套件](#gui-button-kit) | 16:9 |
+| [<img src="../previews/gui-title-ribbons.webp" width="160" alt="Title Ribbons and Rarity Tags · 标题横幅与稀有度标签">](#gui-title-ribbons) | [Title Ribbons and Rarity Tags](#gui-title-ribbons)<br>[标题横幅与稀有度标签](#gui-title-ribbons) | 16:9 |
+| [<img src="../previews/gui-popup-frames.webp" width="160" alt="Popup and Panel Frames · 弹窗与面板框">](#gui-popup-frames) | [Popup and Panel Frames](#gui-popup-frames)<br>[弹窗与面板框](#gui-popup-frames) | 16:9 |
+| [<img src="../previews/gui-hud-bars.webp" width="160" alt="Progress Bars and HUD Kit · 进度条与 HUD">](#gui-hud-bars) | [Progress Bars and HUD Kit](#gui-hud-bars)<br>[进度条与 HUD](#gui-hud-bars) | 16:9 |
+| [<img src="../previews/gui-avatar-frames.webp" width="160" alt="Seasonal Avatar Frames · 头像框">](#gui-avatar-frames) | [Seasonal Avatar Frames](#gui-avatar-frames)<br>[头像框](#gui-avatar-frames) | 16:9 |
+| [<img src="../previews/gui-card-frames.webp" width="160" alt="Character Card Frames · 角色卡牌框">](#gui-card-frames) | [Character Card Frames](#gui-card-frames)<br>[角色卡牌框](#gui-card-frames) | 16:9 |
+| [<img src="../previews/gui-shop-cards.webp" width="160" alt="Shop Currency Bundle Cards · 商城礼包卡">](#gui-shop-cards) | [Shop Currency Bundle Cards](#gui-shop-cards)<br>[商城礼包卡](#gui-shop-cards) | 16:9 |
+| [<img src="../previews/gui-daily-spin.webp" width="160" alt="Daily Prize Wheel Components · 每日转盘组件">](#gui-daily-spin) | [Daily Prize Wheel Components](#gui-daily-spin)<br>[每日转盘组件](#gui-daily-spin) | 16:9 |
+| [<img src="../previews/gui-battle-pass-kit.webp" width="160" alt="Battle Pass Components · 通行证组件">](#gui-battle-pass-kit) | [Battle Pass Components](#gui-battle-pass-kit)<br>[通行证组件](#gui-battle-pass-kit) | 16:9 |
+| [<img src="../previews/gui-combat-lettering.webp" width="160" alt="Combat Callout Lettering · 战斗提示艺术字">](#gui-combat-lettering) | [Combat Callout Lettering](#gui-combat-lettering)<br>[战斗提示艺术字](#gui-combat-lettering) | 16:9 |
 
 <a name="gui-button-kit"></a>
 ## Multicolor Button Kit · 多色按钮套件

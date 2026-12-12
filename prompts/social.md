@@ -2,24 +2,24 @@
 
 # Social & dialogue · 社交与对话
 
-Click a thumbnail to enlarge it. Each **View this template** link opens the matching Mochu AI page. Preview and copy without signing in. Select **使用模板** to sign in and load the original Chinese prompt. Paste any translation or edits into the editor.
+Click a thumbnail in the index to jump to the prompt. Click the image there for a larger view. Each **View this template** link opens the matching Mochu AI page. Preview and copy without signing in. Select **使用模板** to sign in and load the original Chinese prompt. Paste any translation or edits into the editor.
 
-点击缩略图可看大图。每条下方的「在魔触查看此模板」直达详情页，免登录即可预览、复制。点「使用模板」时再登录，编辑器会载入中文原文。英文版或改写稿请自行粘贴。
+点击目录缩略图可跳到对应提示词，再点示例图查看大图。每条下方的「在魔触查看此模板」直达详情页，免登录即可预览、复制。点「使用模板」时再登录，编辑器会载入中文原文。英文版或改写稿请自行粘贴。
 
 <a name="templates"></a>
 
-| Template | 模板 | Ratio |
-| --- | --- | --- |
-| [Cinematic Three Kingdoms Dialogue](#npc-dialogue-real) | [写实剧情对话](#npc-dialogue-real) | 16:9 |
-| [Two-Character Story Dialogue](#npc-dialogue-duo) | [双人立绘对话](#npc-dialogue-duo) | 16:9 |
-| [Chat Bubble Story Scene](#chat-bubble-story) | [聊天气泡式剧情](#chat-bubble-story) | 16:9 |
-| [Visual Novel Dialogue With a Pet](#visual-novel-pet) | [视觉小说对话](#visual-novel-pet) | 16:9 |
-| [Multichannel Chat Panel](#chat-channel) | [聊天频道](#chat-channel) | 16:9 |
-| [Party Game Chat and Team Finder](#chat-social-party) | [派对游戏消息页](#chat-social-party) | 16:9 |
-| [Suggested Friends Popup](#friend-recommend) | [推荐好友](#friend-recommend) | 16:9 |
-| [Futuristic Friend Requests](#friend-trendy) | [潮流好友申请](#friend-trendy) | 16:9 |
-| [Alliance Home Screen](#guild-home) | [联盟主页](#guild-home) | 16:9 |
-| [Guild Capital City](#guild-city) | [军团主城场景](#guild-city) | 16:9 |
+| Preview · 预览 | Template · 模板 | Ratio |
+| :---: | --- | :---: |
+| [<img src="../previews/npc-dialogue-real.webp" width="160" alt="Cinematic Three Kingdoms Dialogue · 写实剧情对话">](#npc-dialogue-real) | [Cinematic Three Kingdoms Dialogue](#npc-dialogue-real)<br>[写实剧情对话](#npc-dialogue-real) | 16:9 |
+| [<img src="../previews/npc-dialogue-duo.webp" width="160" alt="Two-Character Story Dialogue · 双人立绘对话">](#npc-dialogue-duo) | [Two-Character Story Dialogue](#npc-dialogue-duo)<br>[双人立绘对话](#npc-dialogue-duo) | 16:9 |
+| [<img src="../previews/chat-bubble-story.webp" width="160" alt="Chat Bubble Story Scene · 聊天气泡式剧情">](#chat-bubble-story) | [Chat Bubble Story Scene](#chat-bubble-story)<br>[聊天气泡式剧情](#chat-bubble-story) | 16:9 |
+| [<img src="../previews/visual-novel-pet.webp" width="160" alt="Visual Novel Dialogue With a Pet · 视觉小说对话">](#visual-novel-pet) | [Visual Novel Dialogue With a Pet](#visual-novel-pet)<br>[视觉小说对话](#visual-novel-pet) | 16:9 |
+| [<img src="../previews/chat-channel.webp" width="160" alt="Multichannel Chat Panel · 聊天频道">](#chat-channel) | [Multichannel Chat Panel](#chat-channel)<br>[聊天频道](#chat-channel) | 16:9 |
+| [<img src="../previews/chat-social-party.webp" width="160" alt="Party Game Chat and Team Finder · 派对游戏消息页">](#chat-social-party) | [Party Game Chat and Team Finder](#chat-social-party)<br>[派对游戏消息页](#chat-social-party) | 16:9 |
+| [<img src="../previews/friend-recommend.webp" width="160" alt="Suggested Friends Popup · 推荐好友">](#friend-recommend) | [Suggested Friends Popup](#friend-recommend)<br>[推荐好友](#friend-recommend) | 16:9 |
+| [<img src="../previews/friend-trendy.webp" width="160" alt="Futuristic Friend Requests · 潮流好友申请">](#friend-trendy) | [Futuristic Friend Requests](#friend-trendy)<br>[潮流好友申请](#friend-trendy) | 16:9 |
+| [<img src="../previews/guild-home.webp" width="160" alt="Alliance Home Screen · 联盟主页">](#guild-home) | [Alliance Home Screen](#guild-home)<br>[联盟主页](#guild-home) | 16:9 |
+| [<img src="../previews/guild-city.webp" width="160" alt="Guild Capital City · 军团主城场景">](#guild-city) | [Guild Capital City](#guild-city)<br>[军团主城场景](#guild-city) | 16:9 |
 
 <a name="npc-dialogue-real"></a>
 ## Cinematic Three Kingdoms Dialogue · 写实剧情对话

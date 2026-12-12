@@ -2,26 +2,26 @@
 
 # Icons · 图标素材
 
-Click a thumbnail to enlarge it. Each **View this template** link opens the matching Mochu AI page. Preview and copy without signing in. Select **使用模板** to sign in and load the original Chinese prompt. Paste any translation or edits into the editor.
+Click a thumbnail in the index to jump to the prompt. Click the image there for a larger view. Each **View this template** link opens the matching Mochu AI page. Preview and copy without signing in. Select **使用模板** to sign in and load the original Chinese prompt. Paste any translation or edits into the editor.
 
-点击缩略图可看大图。每条下方的「在魔触查看此模板」直达详情页，免登录即可预览、复制。点「使用模板」时再登录，编辑器会载入中文原文。英文版或改写稿请自行粘贴。
+点击目录缩略图可跳到对应提示词，再点示例图查看大图。每条下方的「在魔触查看此模板」直达详情页，免登录即可预览、复制。点「使用模板」时再登录，编辑器会载入中文原文。英文版或改写稿请自行粘贴。
 
 [Mochu guide · Extending a set? Match existing icons / 补齐同套图标](https://www.mochu.art/guides/style-continuation.html)
 
 <a name="templates"></a>
 
-| Template | 模板 | Ratio |
-| --- | --- | --- |
-| [Casual Game Essentials](#icons-casual-items) | [休闲游戏通用图标](#icons-casual-items) | 16:9 |
-| [RPG Main Menu Icons](#icons-main-menu) | [主菜单功能图标](#icons-main-menu) | 16:9 |
-| [White Silhouette Icon Set](#icons-picto-white) | [白色剪影图标](#icons-picto-white) | 16:9 |
-| [Skill Icons](#icons-skills) | [技能图标](#icons-skills) | 16:9 |
-| [Stat and Status Effect Icons](#icons-stats-buffs) | [属性与增益图标](#icons-stats-buffs) | 16:9 |
-| [Weapon and Equipment Tiers](#icons-weapon-tiers) | [武器装备分级图标](#icons-weapon-tiers) | 16:9 |
-| [Treasure Chest Tiers and Opening States](#icons-chest-tiers) | [宝箱分级与开启状态](#icons-chest-tiers) | 16:9 |
-| [Currency Pile Tiers](#icons-currency-piles) | [货币堆叠分档](#icons-currency-piles) | 16:9 |
-| [Gathering and Crafting Resources](#icons-resources) | [采集资源图标](#icons-resources) | 16:9 |
-| [Competitive Rank Badges](#icons-league-ranks) | [段位徽章](#icons-league-ranks) | 16:9 |
+| Preview · 预览 | Template · 模板 | Ratio |
+| :---: | --- | :---: |
+| [<img src="../previews/icons-casual-items.webp" width="160" alt="Casual Game Essentials · 休闲游戏通用图标">](#icons-casual-items) | [Casual Game Essentials](#icons-casual-items)<br>[休闲游戏通用图标](#icons-casual-items) | 16:9 |
+| [<img src="../previews/icons-main-menu.webp" width="160" alt="RPG Main Menu Icons · 主菜单功能图标">](#icons-main-menu) | [RPG Main Menu Icons](#icons-main-menu)<br>[主菜单功能图标](#icons-main-menu) | 16:9 |
+| [<img src="../previews/icons-picto-white.webp" width="160" alt="White Silhouette Icon Set · 白色剪影图标">](#icons-picto-white) | [White Silhouette Icon Set](#icons-picto-white)<br>[白色剪影图标](#icons-picto-white) | 16:9 |
+| [<img src="../previews/icons-skills.webp" width="160" alt="Skill Icons · 技能图标">](#icons-skills) | [Skill Icons](#icons-skills)<br>[技能图标](#icons-skills) | 16:9 |
+| [<img src="../previews/icons-stats-buffs.webp" width="160" alt="Stat and Status Effect Icons · 属性与增益图标">](#icons-stats-buffs) | [Stat and Status Effect Icons](#icons-stats-buffs)<br>[属性与增益图标](#icons-stats-buffs) | 16:9 |
+| [<img src="../previews/icons-weapon-tiers.webp" width="160" alt="Weapon and Equipment Tiers · 武器装备分级图标">](#icons-weapon-tiers) | [Weapon and Equipment Tiers](#icons-weapon-tiers)<br>[武器装备分级图标](#icons-weapon-tiers) | 16:9 |
+| [<img src="../previews/icons-chest-tiers.webp" width="160" alt="Treasure Chest Tiers and Opening States · 宝箱分级与开启状态">](#icons-chest-tiers) | [Treasure Chest Tiers and Opening States](#icons-chest-tiers)<br>[宝箱分级与开启状态](#icons-chest-tiers) | 16:9 |
+| [<img src="../previews/icons-currency-piles.webp" width="160" alt="Currency Pile Tiers · 货币堆叠分档">](#icons-currency-piles) | [Currency Pile Tiers](#icons-currency-piles)<br>[货币堆叠分档](#icons-currency-piles) | 16:9 |
+| [<img src="../previews/icons-resources.webp" width="160" alt="Gathering and Crafting Resources · 采集资源图标">](#icons-resources) | [Gathering and Crafting Resources](#icons-resources)<br>[采集资源图标](#icons-resources) | 16:9 |
+| [<img src="../previews/icons-league-ranks.webp" width="160" alt="Competitive Rank Badges · 段位徽章">](#icons-league-ranks) | [Competitive Rank Badges](#icons-league-ranks)<br>[段位徽章](#icons-league-ranks) | 16:9 |
 
 <a name="icons-casual-items"></a>
 ## Casual Game Essentials · 休闲游戏通用图标

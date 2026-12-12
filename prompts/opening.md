@@ -2,31 +2,33 @@
 
 # Login & opening · 登录与开场
 
-Click a thumbnail to enlarge it. Each **View this template** link opens the matching Mochu AI page. Preview and copy without signing in. Select **使用模板** to sign in and load the original Chinese prompt. Paste any translation or edits into the editor.
+Click a thumbnail in the index to jump to the prompt. Click the image there for a larger view. Each **View this template** link opens the matching Mochu AI page. Preview and copy without signing in. Select **使用模板** to sign in and load the original Chinese prompt. Paste any translation or edits into the editor.
 
-点击缩略图可看大图。每条下方的「在魔触查看此模板」直达详情页，免登录即可预览、复制。点「使用模板」时再登录，编辑器会载入中文原文。英文版或改写稿请自行粘贴。
+点击目录缩略图可跳到对应提示词，再点示例图查看大图。每条下方的「在魔触查看此模板」直达详情页，免登录即可预览、复制。点「使用模板」时再登录，编辑器会载入中文原文。英文版或改写稿请自行粘贴。
 
 <a name="templates"></a>
 
-| Template | 模板 | Ratio |
-| --- | --- | --- |
-| [Party Game Login Screen](#login-party) | [派对游戏登录页](#login-party) | 16:9 |
-| [Fantasy Login and Server Switch](#login-enter-server) | [Logo + 换服进入页](#login-enter-server) | 16:9 |
-| [Ink Wash Wuxia Login Screen](#login-portrait-ink) | [竖屏国风登录页](#login-portrait-ink) | 9:16 |
-| [Server Selection Dialog](#server-select) | [选择服务器](#server-select) | 16:9 |
-| [Realistic Face Customization](#face-custom) | [写实捏脸](#face-custom) | 16:9 |
-| [Chibi Character Class Selection](#class-select-chibi) | [Q版创角选职业](#class-select-chibi) | 16:9 |
-| [Party Game Costume Selection](#outfit-select-party) | [派对游戏套装选择](#outfit-select-party) | 16:9 |
-| [System Announcement Dialog](#announcement) | [系统公告](#announcement) | 16:9 |
-| [Illustrated Loading Screen With Gameplay Tip](#loading-tip) | [加载页小贴士](#loading-tip) | 16:9 |
-| [Ink Wash Chapter Title Card](#chapter-title) | [章节标题过场](#chapter-title) | 16:9 |
+| Preview · 预览 | Template · 模板 | Ratio |
+| :---: | --- | :---: |
+| [<img src="https://www.mochu.art/media/style-prompt-library/login-party.webp" width="160" alt="Party Game Login Screen · 派对游戏登录页">](#login-party) | [Party Game Login Screen](#login-party)<br>[派对游戏登录页](#login-party) | 16:9 |
+| [<img src="../previews/login-enter-server.webp" width="160" alt="Fantasy Login and Server Switch · Logo + 换服进入页">](#login-enter-server) | [Fantasy Login and Server Switch](#login-enter-server)<br>[Logo + 换服进入页](#login-enter-server) | 16:9 |
+| [<img src="../previews/login-portrait-ink.webp" height="112" alt="Ink Wash Wuxia Login Screen · 竖屏国风登录页">](#login-portrait-ink) | [Ink Wash Wuxia Login Screen](#login-portrait-ink)<br>[竖屏国风登录页](#login-portrait-ink) | 9:16 |
+| [<img src="../previews/server-select.webp" width="160" alt="Server Selection Dialog · 选择服务器">](#server-select) | [Server Selection Dialog](#server-select)<br>[选择服务器](#server-select) | 16:9 |
+| [<img src="../previews/face-custom.webp" width="160" alt="Realistic Face Customization · 写实捏脸">](#face-custom) | [Realistic Face Customization](#face-custom)<br>[写实捏脸](#face-custom) | 16:9 |
+| [<img src="../previews/class-select-chibi.webp" width="160" alt="Chibi Character Class Selection · Q版创角选职业">](#class-select-chibi) | [Chibi Character Class Selection](#class-select-chibi)<br>[Q版创角选职业](#class-select-chibi) | 16:9 |
+| [<img src="../previews/outfit-select-party.webp" width="160" alt="Party Game Costume Selection · 派对游戏套装选择">](#outfit-select-party) | [Party Game Costume Selection](#outfit-select-party)<br>[派对游戏套装选择](#outfit-select-party) | 16:9 |
+| [<img src="../previews/announcement.webp" width="160" alt="System Announcement Dialog · 系统公告">](#announcement) | [System Announcement Dialog](#announcement)<br>[系统公告](#announcement) | 16:9 |
+| [<img src="../previews/loading-tip.webp" width="160" alt="Illustrated Loading Screen With Gameplay Tip · 加载页小贴士">](#loading-tip) | [Illustrated Loading Screen With Gameplay Tip](#loading-tip)<br>[加载页小贴士](#loading-tip) | 16:9 |
+| [<img src="../previews/chapter-title.webp" width="160" alt="Ink Wash Chapter Title Card · 章节标题过场">](#chapter-title) | [Ink Wash Chapter Title Card](#chapter-title)<br>[章节标题过场](#chapter-title) | 16:9 |
 
 <a name="login-party"></a>
 ## Party Game Login Screen · 派对游戏登录页
 
 **16:9**　Anime illustration · 日系二次元立绘　/　`login-party`
 
-> Text-only template · 本条仅提供提示词
+[![Party Game Login Screen · 派对游戏登录页](https://www.mochu.art/media/style-prompt-library/login-party.webp)](https://www.mochu.art/prompts/login-party?utm_source=github&utm_medium=referral&utm_campaign=game_asset_prompts&utm_content=login-party)
+
+*Online preview only · 此图仅供在线预览*
 
 **English**
 

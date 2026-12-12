@@ -2,24 +2,24 @@
 
 # Home & lobbies · 主界面与大厅
 
-Click a thumbnail to enlarge it. Each **View this template** link opens the matching Mochu AI page. Preview and copy without signing in. Select **使用模板** to sign in and load the original Chinese prompt. Paste any translation or edits into the editor.
+Click a thumbnail in the index to jump to the prompt. Click the image there for a larger view. Each **View this template** link opens the matching Mochu AI page. Preview and copy without signing in. Select **使用模板** to sign in and load the original Chinese prompt. Paste any translation or edits into the editor.
 
-点击缩略图可看大图。每条下方的「在魔触查看此模板」直达详情页，免登录即可预览、复制。点「使用模板」时再登录，编辑器会载入中文原文。英文版或改写稿请自行粘贴。
+点击目录缩略图可跳到对应提示词，再点示例图查看大图。每条下方的「在魔触查看此模板」直达详情页，免登录即可预览、复制。点「使用模板」时再登录，编辑器会载入中文原文。英文版或改写稿请自行粘贴。
 
 <a name="templates"></a>
 
-| Template | 模板 | Ratio |
-| --- | --- | --- |
-| [Hero Shooter Lobby](#lobby-hero-shooter) | [英雄射击大厅](#lobby-hero-shooter) | 16:9 |
-| [Open Plaza Party Game Lobby](#lobby-party-open) | [派对游戏开放大厅](#lobby-party-open) | 16:9 |
-| [Street Style Portrait Home Screen](#lobby-trendy-portrait) | [潮流竖屏主界面](#lobby-trendy-portrait) | 9:16 |
-| [Casual Match-3 Castle Home Screen](#lobby-casual-home) | [三消休闲主界面](#lobby-casual-home) | 9:16 |
-| [Steampunk Airship Hub](#lobby-airship-hub) | [场景化主城](#lobby-airship-hub) | 16:9 |
-| [Xianxia Mountain City Hub](#lobby-xianxia-scroll) | [竖屏仙侠山海主城](#lobby-xianxia-scroll) | 9:16 |
-| [Post-Apocalyptic Mini-Game Level Lobby](#mini-zombie-lobby) | [小游戏关卡大厅](#mini-zombie-lobby) | 9:16 |
-| [Idle Cultivation Mini-Game Home Screen](#mini-xiuxian-idle) | [小游戏修仙挂机主界面](#mini-xiuxian-idle) | 9:16 |
-| [Idle Mushroom Battle Home Screen](#mini-mushroom-idle) | [小游戏放置战斗主界面](#mini-mushroom-idle) | 9:16 |
-| [Party Game Mode Selection](#mode-select) | [玩法选择](#mode-select) | 16:9 |
+| Preview · 预览 | Template · 模板 | Ratio |
+| :---: | --- | :---: |
+| [<img src="../previews/lobby-hero-shooter.webp" width="160" alt="Hero Shooter Lobby · 英雄射击大厅">](#lobby-hero-shooter) | [Hero Shooter Lobby](#lobby-hero-shooter)<br>[英雄射击大厅](#lobby-hero-shooter) | 16:9 |
+| [<img src="../previews/lobby-party-open.webp" width="160" alt="Open Plaza Party Game Lobby · 派对游戏开放大厅">](#lobby-party-open) | [Open Plaza Party Game Lobby](#lobby-party-open)<br>[派对游戏开放大厅](#lobby-party-open) | 16:9 |
+| [<img src="../previews/lobby-trendy-portrait.webp" height="112" alt="Street Style Portrait Home Screen · 潮流竖屏主界面">](#lobby-trendy-portrait) | [Street Style Portrait Home Screen](#lobby-trendy-portrait)<br>[潮流竖屏主界面](#lobby-trendy-portrait) | 9:16 |
+| [<img src="../previews/lobby-casual-home.webp" height="112" alt="Casual Match-3 Castle Home Screen · 三消休闲主界面">](#lobby-casual-home) | [Casual Match-3 Castle Home Screen](#lobby-casual-home)<br>[三消休闲主界面](#lobby-casual-home) | 9:16 |
+| [<img src="../previews/lobby-airship-hub.webp" width="160" alt="Steampunk Airship Hub · 场景化主城">](#lobby-airship-hub) | [Steampunk Airship Hub](#lobby-airship-hub)<br>[场景化主城](#lobby-airship-hub) | 16:9 |
+| [<img src="../previews/lobby-xianxia-scroll.webp" height="112" alt="Xianxia Mountain City Hub · 竖屏仙侠山海主城">](#lobby-xianxia-scroll) | [Xianxia Mountain City Hub](#lobby-xianxia-scroll)<br>[竖屏仙侠山海主城](#lobby-xianxia-scroll) | 9:16 |
+| [<img src="../previews/mini-zombie-lobby.webp" height="112" alt="Post-Apocalyptic Mini-Game Level Lobby · 小游戏关卡大厅">](#mini-zombie-lobby) | [Post-Apocalyptic Mini-Game Level Lobby](#mini-zombie-lobby)<br>[小游戏关卡大厅](#mini-zombie-lobby) | 9:16 |
+| [<img src="../previews/mini-xiuxian-idle.webp" height="112" alt="Idle Cultivation Mini-Game Home Screen · 小游戏修仙挂机主界面">](#mini-xiuxian-idle) | [Idle Cultivation Mini-Game Home Screen](#mini-xiuxian-idle)<br>[小游戏修仙挂机主界面](#mini-xiuxian-idle) | 9:16 |
+| [<img src="../previews/mini-mushroom-idle.webp" height="112" alt="Idle Mushroom Battle Home Screen · 小游戏放置战斗主界面">](#mini-mushroom-idle) | [Idle Mushroom Battle Home Screen](#mini-mushroom-idle)<br>[小游戏放置战斗主界面](#mini-mushroom-idle) | 9:16 |
+| [<img src="../previews/mode-select.webp" width="160" alt="Party Game Mode Selection · 玩法选择">](#mode-select) | [Party Game Mode Selection](#mode-select)<br>[玩法选择](#mode-select) | 16:9 |
 
 <a name="lobby-hero-shooter"></a>
 ## Hero Shooter Lobby · 英雄射击大厅

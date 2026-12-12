@@ -2,24 +2,24 @@
 
 # Character progression · 角色与养成
 
-Click a thumbnail to enlarge it. Each **View this template** link opens the matching Mochu AI page. Preview and copy without signing in. Select **使用模板** to sign in and load the original Chinese prompt. Paste any translation or edits into the editor.
+Click a thumbnail in the index to jump to the prompt. Click the image there for a larger view. Each **View this template** link opens the matching Mochu AI page. Preview and copy without signing in. Select **使用模板** to sign in and load the original Chinese prompt. Paste any translation or edits into the editor.
 
-点击缩略图可看大图。每条下方的「在魔触查看此模板」直达详情页，免登录即可预览、复制。点「使用模板」时再登录，编辑器会载入中文原文。英文版或改写稿请自行粘贴。
+点击目录缩略图可跳到对应提示词，再点示例图查看大图。每条下方的「在魔触查看此模板」直达详情页，免登录即可预览、复制。点「使用模板」时再登录，编辑器会载入中文原文。英文版或改写稿请自行粘贴。
 
 <a name="templates"></a>
 
-| Template | 模板 | Ratio |
-| --- | --- | --- |
-| [SSR Character Profile](#hero-detail-ssr) | [SSR 角色详情](#hero-detail-ssr) | 16:9 |
-| [Hero Roster Grid](#hero-roster-pc) | [英雄图鉴网格](#hero-roster-pc) | 16:9 |
-| [Three Kingdoms General Gallery](#general-gallery) | [武将竖卡长廊](#general-gallery) | 16:9 |
-| [Companion Level Up](#hero-upgrade-portrait) | [竖屏伙伴升级](#hero-upgrade-portrait) | 9:16 |
-| [Squad Skill Details](#skill-book) | [阵容技能详情](#skill-book) | 16:9 |
-| [Ability Tree](#ability-tree) | [能力之树](#ability-tree) | 16:9 |
-| [Character Outfit Wardrobe](#outfit-wardrobe) | [时装换装](#outfit-wardrobe) | 16:9 |
-| [Spirit Beast Collection](#pet-collection) | [灵兽收集格](#pet-collection) | 9:16 |
-| [Squad Turn Order](#formation-order) | [行动顺序编队](#formation-order) | 16:9 |
-| [Famous Generals Codex](#general-codex) | [名将谱图鉴](#general-codex) | 16:9 |
+| Preview · 预览 | Template · 模板 | Ratio |
+| :---: | --- | :---: |
+| [<img src="../previews/hero-detail-ssr.webp" width="160" alt="SSR Character Profile · SSR 角色详情">](#hero-detail-ssr) | [SSR Character Profile](#hero-detail-ssr)<br>[SSR 角色详情](#hero-detail-ssr) | 16:9 |
+| [<img src="../previews/hero-roster-pc.webp" width="160" alt="Hero Roster Grid · 英雄图鉴网格">](#hero-roster-pc) | [Hero Roster Grid](#hero-roster-pc)<br>[英雄图鉴网格](#hero-roster-pc) | 16:9 |
+| [<img src="../previews/general-gallery.webp" width="160" alt="Three Kingdoms General Gallery · 武将竖卡长廊">](#general-gallery) | [Three Kingdoms General Gallery](#general-gallery)<br>[武将竖卡长廊](#general-gallery) | 16:9 |
+| [<img src="../previews/hero-upgrade-portrait.webp" height="112" alt="Companion Level Up · 竖屏伙伴升级">](#hero-upgrade-portrait) | [Companion Level Up](#hero-upgrade-portrait)<br>[竖屏伙伴升级](#hero-upgrade-portrait) | 9:16 |
+| [<img src="../previews/skill-book.webp" width="160" alt="Squad Skill Details · 阵容技能详情">](#skill-book) | [Squad Skill Details](#skill-book)<br>[阵容技能详情](#skill-book) | 16:9 |
+| [<img src="../previews/ability-tree.webp" width="160" alt="Ability Tree · 能力之树">](#ability-tree) | [Ability Tree](#ability-tree)<br>[能力之树](#ability-tree) | 16:9 |
+| [<img src="../previews/outfit-wardrobe.webp" width="160" alt="Character Outfit Wardrobe · 时装换装">](#outfit-wardrobe) | [Character Outfit Wardrobe](#outfit-wardrobe)<br>[时装换装](#outfit-wardrobe) | 16:9 |
+| [<img src="../previews/pet-collection.webp" height="112" alt="Spirit Beast Collection · 灵兽收集格">](#pet-collection) | [Spirit Beast Collection](#pet-collection)<br>[灵兽收集格](#pet-collection) | 9:16 |
+| [<img src="../previews/formation-order.webp" width="160" alt="Squad Turn Order · 行动顺序编队">](#formation-order) | [Squad Turn Order](#formation-order)<br>[行动顺序编队](#formation-order) | 16:9 |
+| [<img src="../previews/general-codex.webp" width="160" alt="Famous Generals Codex · 名将谱图鉴">](#general-codex) | [Famous Generals Codex](#general-codex)<br>[名将谱图鉴](#general-codex) | 16:9 |
 
 <a name="hero-detail-ssr"></a>
 ## SSR Character Profile · SSR 角色详情

@@ -2,24 +2,24 @@
 
 # Inventory & items · 背包与道具
 
-Click a thumbnail to enlarge it. Each **View this template** link opens the matching Mochu AI page. Preview and copy without signing in. Select **使用模板** to sign in and load the original Chinese prompt. Paste any translation or edits into the editor.
+Click a thumbnail in the index to jump to the prompt. Click the image there for a larger view. Each **View this template** link opens the matching Mochu AI page. Preview and copy without signing in. Select **使用模板** to sign in and load the original Chinese prompt. Paste any translation or edits into the editor.
 
-点击缩略图可看大图。每条下方的「在魔触查看此模板」直达详情页，免登录即可预览、复制。点「使用模板」时再登录，编辑器会载入中文原文。英文版或改写稿请自行粘贴。
+点击目录缩略图可跳到对应提示词，再点示例图查看大图。每条下方的「在魔触查看此模板」直达详情页，免登录即可预览、复制。点「使用模板」时再登录，编辑器会载入中文原文。英文版或改写稿请自行粘贴。
 
 <a name="templates"></a>
 
-| Template | 模板 | Ratio |
-| --- | --- | --- |
-| [Inventory Popup](#inventory-popup) | [背包弹窗](#inventory-popup) | 16:9 |
-| [Paper Inventory Panel](#inventory-scroll) | [国风背包](#inventory-scroll) | 16:9 |
-| [Storage Locker Transfer](#storage-transfer) | [储物柜存取](#storage-transfer) | 16:9 |
-| [Spirit Ring Breakthrough](#crystal-breakthrough) | [水晶球突破](#crystal-breakthrough) | 16:9 |
-| [Dragon Altar Fusion](#dragon-forge) | [炼妖祭坛](#dragon-forge) | 16:9 |
-| [Dragon Merge Book](#merge-book) | [合成图鉴书](#merge-book) | 16:9 |
-| [Daily VIP Reward Chests](#vip-daily-chests) | [每日礼包宝箱](#vip-daily-chests) | 16:9 |
-| [Merchant Exchange Shop](#merchant-shop) | [商人兑换铺](#merchant-shop) | 16:9 |
-| [Avatar and Frame Picker](#avatar-picker) | [头像与头像框](#avatar-picker) | 16:9 |
-| [Item Description Cards](#item-cards) | [道具说明卡列表](#item-cards) | 16:9 |
+| Preview · 预览 | Template · 模板 | Ratio |
+| :---: | --- | :---: |
+| [<img src="../previews/inventory-popup.webp" width="160" alt="Inventory Popup · 背包弹窗">](#inventory-popup) | [Inventory Popup](#inventory-popup)<br>[背包弹窗](#inventory-popup) | 16:9 |
+| [<img src="../previews/inventory-scroll.webp" width="160" alt="Paper Inventory Panel · 国风背包">](#inventory-scroll) | [Paper Inventory Panel](#inventory-scroll)<br>[国风背包](#inventory-scroll) | 16:9 |
+| [<img src="../previews/storage-transfer.webp" width="160" alt="Storage Locker Transfer · 储物柜存取">](#storage-transfer) | [Storage Locker Transfer](#storage-transfer)<br>[储物柜存取](#storage-transfer) | 16:9 |
+| [<img src="../previews/crystal-breakthrough.webp" width="160" alt="Spirit Ring Breakthrough · 水晶球突破">](#crystal-breakthrough) | [Spirit Ring Breakthrough](#crystal-breakthrough)<br>[水晶球突破](#crystal-breakthrough) | 16:9 |
+| [<img src="../previews/dragon-forge.webp" width="160" alt="Dragon Altar Fusion · 炼妖祭坛">](#dragon-forge) | [Dragon Altar Fusion](#dragon-forge)<br>[炼妖祭坛](#dragon-forge) | 16:9 |
+| [<img src="../previews/merge-book.webp" width="160" alt="Dragon Merge Book · 合成图鉴书">](#merge-book) | [Dragon Merge Book](#merge-book)<br>[合成图鉴书](#merge-book) | 16:9 |
+| [<img src="../previews/vip-daily-chests.webp" width="160" alt="Daily VIP Reward Chests · 每日礼包宝箱">](#vip-daily-chests) | [Daily VIP Reward Chests](#vip-daily-chests)<br>[每日礼包宝箱](#vip-daily-chests) | 16:9 |
+| [<img src="../previews/merchant-shop.webp" width="160" alt="Merchant Exchange Shop · 商人兑换铺">](#merchant-shop) | [Merchant Exchange Shop](#merchant-shop)<br>[商人兑换铺](#merchant-shop) | 16:9 |
+| [<img src="../previews/avatar-picker.webp" width="160" alt="Avatar and Frame Picker · 头像与头像框">](#avatar-picker) | [Avatar and Frame Picker](#avatar-picker)<br>[头像与头像框](#avatar-picker) | 16:9 |
+| [<img src="../previews/item-cards.webp" width="160" alt="Item Description Cards · 道具说明卡列表">](#item-cards) | [Item Description Cards](#item-cards)<br>[道具说明卡列表](#item-cards) | 16:9 |
 
 <a name="inventory-popup"></a>
 ## Inventory Popup · 背包弹窗

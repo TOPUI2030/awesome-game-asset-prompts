@@ -2,24 +2,24 @@
 
 # Results & callouts · 战斗提示与结算
 
-Click a thumbnail to enlarge it. Each **View this template** link opens the matching Mochu AI page. Preview and copy without signing in. Select **使用模板** to sign in and load the original Chinese prompt. Paste any translation or edits into the editor.
+Click a thumbnail in the index to jump to the prompt. Click the image there for a larger view. Each **View this template** link opens the matching Mochu AI page. Preview and copy without signing in. Select **使用模板** to sign in and load the original Chinese prompt. Paste any translation or edits into the editor.
 
-点击缩略图可看大图。每条下方的「在魔触查看此模板」直达详情页，免登录即可预览、复制。点「使用模板」时再登录，编辑器会载入中文原文。英文版或改写稿请自行粘贴。
+点击目录缩略图可跳到对应提示词，再点示例图查看大图。每条下方的「在魔触查看此模板」直达详情页，免登录即可预览、复制。点「使用模板」时再登录，编辑器会载入中文原文。英文版或改写稿请自行粘贴。
 
 <a name="templates"></a>
 
-| Template | 模板 | Ratio |
-| --- | --- | --- |
-| [Six-Hero Victory Lineup](#victory-lineup) | [胜利全队站位](#victory-lineup) | 16:9 |
-| [Folding Fan Victory Screen](#victory-fan) | [折扇胜利结算](#victory-fan) | 16:9 |
-| [Squad Ranking and MVP Results](#team-mvp-result) | [小队排名结算](#team-mvp-result) | 16:9 |
-| [Victory Reward Scroll](#victory-scroll) | [卷轴式胜利](#victory-scroll) | 16:9 |
-| [Mini-Game Challenge Results](#mini-challenge-success) | [小游戏挑战成功](#mini-challenge-success) | 9:16 |
-| [Silver Rank Promotion Badge](#rank-up-badge) | [段位晋升](#rank-up-badge) | 16:9 |
-| [Arena Duel Intro](#vs-duel) | [竞技场对决](#vs-duel) | 16:9 |
-| [Match Found Lobby Overlay](#match-found) | [匹配成功](#match-found) | 16:9 |
-| [Two-Team Battle Statistics](#battle-stats) | [战斗统计](#battle-stats) | 16:9 |
-| [Winged Level-Up Stat Comparison](#level-up-wings) | [升级属性提升](#level-up-wings) | 16:9 |
+| Preview · 预览 | Template · 模板 | Ratio |
+| :---: | --- | :---: |
+| [<img src="../previews/victory-lineup.webp" width="160" alt="Six-Hero Victory Lineup · 胜利全队站位">](#victory-lineup) | [Six-Hero Victory Lineup](#victory-lineup)<br>[胜利全队站位](#victory-lineup) | 16:9 |
+| [<img src="../previews/victory-fan.webp" width="160" alt="Folding Fan Victory Screen · 折扇胜利结算">](#victory-fan) | [Folding Fan Victory Screen](#victory-fan)<br>[折扇胜利结算](#victory-fan) | 16:9 |
+| [<img src="../previews/team-mvp-result.webp" width="160" alt="Squad Ranking and MVP Results · 小队排名结算">](#team-mvp-result) | [Squad Ranking and MVP Results](#team-mvp-result)<br>[小队排名结算](#team-mvp-result) | 16:9 |
+| [<img src="../previews/victory-scroll.webp" width="160" alt="Victory Reward Scroll · 卷轴式胜利">](#victory-scroll) | [Victory Reward Scroll](#victory-scroll)<br>[卷轴式胜利](#victory-scroll) | 16:9 |
+| [<img src="../previews/mini-challenge-success.webp" height="112" alt="Mini-Game Challenge Results · 小游戏挑战成功">](#mini-challenge-success) | [Mini-Game Challenge Results](#mini-challenge-success)<br>[小游戏挑战成功](#mini-challenge-success) | 9:16 |
+| [<img src="../previews/rank-up-badge.webp" width="160" alt="Silver Rank Promotion Badge · 段位晋升">](#rank-up-badge) | [Silver Rank Promotion Badge](#rank-up-badge)<br>[段位晋升](#rank-up-badge) | 16:9 |
+| [<img src="../previews/vs-duel.webp" width="160" alt="Arena Duel Intro · 竞技场对决">](#vs-duel) | [Arena Duel Intro](#vs-duel)<br>[竞技场对决](#vs-duel) | 16:9 |
+| [<img src="../previews/match-found.webp" width="160" alt="Match Found Lobby Overlay · 匹配成功">](#match-found) | [Match Found Lobby Overlay](#match-found)<br>[匹配成功](#match-found) | 16:9 |
+| [<img src="../previews/battle-stats.webp" width="160" alt="Two-Team Battle Statistics · 战斗统计">](#battle-stats) | [Two-Team Battle Statistics](#battle-stats)<br>[战斗统计](#battle-stats) | 16:9 |
+| [<img src="../previews/level-up-wings.webp" width="160" alt="Winged Level-Up Stat Comparison · 升级属性提升">](#level-up-wings) | [Winged Level-Up Stat Comparison](#level-up-wings)<br>[升级属性提升](#level-up-wings) | 16:9 |
 
 <a name="victory-lineup"></a>
 ## Six-Hero Victory Lineup · 胜利全队站位

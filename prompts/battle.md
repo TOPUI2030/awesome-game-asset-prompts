@@ -2,24 +2,24 @@
 
 # Combat & HUD · 战斗与HUD
 
-Click a thumbnail to enlarge it. Each **View this template** link opens the matching Mochu AI page. Preview and copy without signing in. Select **使用模板** to sign in and load the original Chinese prompt. Paste any translation or edits into the editor.
+Click a thumbnail in the index to jump to the prompt. Click the image there for a larger view. Each **View this template** link opens the matching Mochu AI page. Preview and copy without signing in. Select **使用模板** to sign in and load the original Chinese prompt. Paste any translation or edits into the editor.
 
-点击缩略图可看大图。每条下方的「在魔触查看此模板」直达详情页，免登录即可预览、复制。点「使用模板」时再登录，编辑器会载入中文原文。英文版或改写稿请自行粘贴。
+点击目录缩略图可跳到对应提示词，再点示例图查看大图。每条下方的「在魔触查看此模板」直达详情页，免登录即可预览、复制。点「使用模板」时再登录，编辑器会载入中文原文。英文版或改写稿请自行粘贴。
 
 <a name="templates"></a>
 
-| Template | 模板 | Ratio |
-| --- | --- | --- |
-| [Hero Selection Wheel](#hero-select-ring) | [英雄选择](#hero-select-ring) | 16:9 |
-| [Top-Down Tactical Shooter HUD](#iso-tactical-pc) | [俯视角战术射击](#iso-tactical-pc) | 16:9 |
-| [Strategy Game Army Clash](#slg-army-battle) | [SLG 军团对战](#slg-army-battle) | 16:9 |
-| [Grid-Based Tactical RPG Battle](#grid-srpg) | [格子战棋战斗](#grid-srpg) | 16:9 |
-| [Match-3 PvP Duel](#match3-pvp) | [三消对战](#match3-pvp) | 9:16 |
-| [Side-View Turn-Based RPG Battle](#side-turn-battle) | [横版回合战斗](#side-turn-battle) | 16:9 |
-| [Portrait Zombie Defense Battle](#mini-zombie-battle) | [小游戏竖屏防线射击](#mini-zombie-battle) | 9:16 |
-| [Roguelike Skill Choice Cards](#mini-roguelike-skill) | [肉鸽三选一技能](#mini-roguelike-skill) | 9:16 |
-| [Enemy Turn Sword Emblem](#enemy-turn-banner) | [回合切换提示](#enemy-turn-banner) | 16:9 |
-| [Boss Warning Tape Banner](#boss-warning-tape) | [强敌来袭警告](#boss-warning-tape) | 16:9 |
+| Preview · 预览 | Template · 模板 | Ratio |
+| :---: | --- | :---: |
+| [<img src="../previews/hero-select-ring.webp" width="160" alt="Hero Selection Wheel · 英雄选择">](#hero-select-ring) | [Hero Selection Wheel](#hero-select-ring)<br>[英雄选择](#hero-select-ring) | 16:9 |
+| [<img src="../previews/iso-tactical-pc.webp" width="160" alt="Top-Down Tactical Shooter HUD · 俯视角战术射击">](#iso-tactical-pc) | [Top-Down Tactical Shooter HUD](#iso-tactical-pc)<br>[俯视角战术射击](#iso-tactical-pc) | 16:9 |
+| [<img src="../previews/slg-army-battle.webp" width="160" alt="Strategy Game Army Clash · SLG 军团对战">](#slg-army-battle) | [Strategy Game Army Clash](#slg-army-battle)<br>[SLG 军团对战](#slg-army-battle) | 16:9 |
+| [<img src="../previews/grid-srpg.webp" width="160" alt="Grid-Based Tactical RPG Battle · 格子战棋战斗">](#grid-srpg) | [Grid-Based Tactical RPG Battle](#grid-srpg)<br>[格子战棋战斗](#grid-srpg) | 16:9 |
+| [<img src="../previews/match3-pvp.webp" height="112" alt="Match-3 PvP Duel · 三消对战">](#match3-pvp) | [Match-3 PvP Duel](#match3-pvp)<br>[三消对战](#match3-pvp) | 9:16 |
+| [<img src="../previews/side-turn-battle.webp" width="160" alt="Side-View Turn-Based RPG Battle · 横版回合战斗">](#side-turn-battle) | [Side-View Turn-Based RPG Battle](#side-turn-battle)<br>[横版回合战斗](#side-turn-battle) | 16:9 |
+| [<img src="../previews/mini-zombie-battle.webp" height="112" alt="Portrait Zombie Defense Battle · 小游戏竖屏防线射击">](#mini-zombie-battle) | [Portrait Zombie Defense Battle](#mini-zombie-battle)<br>[小游戏竖屏防线射击](#mini-zombie-battle) | 9:16 |
+| [<img src="../previews/mini-roguelike-skill.webp" height="112" alt="Roguelike Skill Choice Cards · 肉鸽三选一技能">](#mini-roguelike-skill) | [Roguelike Skill Choice Cards](#mini-roguelike-skill)<br>[肉鸽三选一技能](#mini-roguelike-skill) | 9:16 |
+| [<img src="../previews/enemy-turn-banner.webp" width="160" alt="Enemy Turn Sword Emblem · 回合切换提示">](#enemy-turn-banner) | [Enemy Turn Sword Emblem](#enemy-turn-banner)<br>[回合切换提示](#enemy-turn-banner) | 16:9 |
+| [<img src="../previews/boss-warning-tape.webp" width="160" alt="Boss Warning Tape Banner · 强敌来袭警告">](#boss-warning-tape) | [Boss Warning Tape Banner](#boss-warning-tape)<br>[强敌来袭警告](#boss-warning-tape) | 16:9 |
 
 <a name="hero-select-ring"></a>
 ## Hero Selection Wheel · 英雄选择

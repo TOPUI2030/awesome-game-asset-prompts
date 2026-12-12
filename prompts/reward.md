@@ -2,24 +2,24 @@
 
 # Rewards & events · 奖励与活动
 
-Click a thumbnail to enlarge it. Each **View this template** link opens the matching Mochu AI page. Preview and copy without signing in. Select **使用模板** to sign in and load the original Chinese prompt. Paste any translation or edits into the editor.
+Click a thumbnail in the index to jump to the prompt. Click the image there for a larger view. Each **View this template** link opens the matching Mochu AI page. Preview and copy without signing in. Select **使用模板** to sign in and load the original Chinese prompt. Paste any translation or edits into the editor.
 
-点击缩略图可看大图。每条下方的「在魔触查看此模板」直达详情页，免登录即可预览、复制。点「使用模板」时再登录，编辑器会载入中文原文。英文版或改写稿请自行粘贴。
+点击目录缩略图可跳到对应提示词，再点示例图查看大图。每条下方的「在魔触查看此模板」直达详情页，免登录即可预览、复制。点「使用模板」时再登录，编辑器会载入中文原文。英文版或改写稿请自行粘贴。
 
 <a name="templates"></a>
 
-| Template | 模板 | Ratio |
-| --- | --- | --- |
-| [Reward Reveal Banner](#reward-ribbon) | [恭喜获得横幅](#reward-ribbon) | 16:9 |
-| [New General Reveal](#general-obtained) | [获得名将演出](#general-obtained) | 16:9 |
-| [30-Day Milestones](#thirty-day-goal) | [30 天目标](#thirty-day-goal) | 16:9 |
-| [Seven-Day Login Board](#sign-in-portrait) | [竖屏七日签到](#sign-in-portrait) | 9:16 |
-| [Quest List Popup](#task-list) | [任务列表弹窗](#task-list) | 16:9 |
-| [Hero Unlock Missions](#growth-task) | [成长任务送神将](#growth-task) | 16:9 |
-| [Leaderboard Podiums](#leaderboard-podium) | [排行榜三甲](#leaderboard-podium) | 16:9 |
-| [Lucky Prize Wheel](#lucky-wheel) | [欢乐转盘](#lucky-wheel) | 16:9 |
-| [Festival Wish Event](#event-banner-wish) | [节日祈愿活动](#event-banner-wish) | 16:9 |
-| [Celebration Login Rewards](#seven-day-celebration) | [庆典七日签到](#seven-day-celebration) | 16:9 |
+| Preview · 预览 | Template · 模板 | Ratio |
+| :---: | --- | :---: |
+| [<img src="../previews/reward-ribbon.webp" width="160" alt="Reward Reveal Banner · 恭喜获得横幅">](#reward-ribbon) | [Reward Reveal Banner](#reward-ribbon)<br>[恭喜获得横幅](#reward-ribbon) | 16:9 |
+| [<img src="../previews/general-obtained.webp" width="160" alt="New General Reveal · 获得名将演出">](#general-obtained) | [New General Reveal](#general-obtained)<br>[获得名将演出](#general-obtained) | 16:9 |
+| [<img src="../previews/thirty-day-goal.webp" width="160" alt="30-Day Milestones · 30 天目标">](#thirty-day-goal) | [30-Day Milestones](#thirty-day-goal)<br>[30 天目标](#thirty-day-goal) | 16:9 |
+| [<img src="../previews/sign-in-portrait.webp" height="112" alt="Seven-Day Login Board · 竖屏七日签到">](#sign-in-portrait) | [Seven-Day Login Board](#sign-in-portrait)<br>[竖屏七日签到](#sign-in-portrait) | 9:16 |
+| [<img src="../previews/task-list.webp" width="160" alt="Quest List Popup · 任务列表弹窗">](#task-list) | [Quest List Popup](#task-list)<br>[任务列表弹窗](#task-list) | 16:9 |
+| [<img src="../previews/growth-task.webp" width="160" alt="Hero Unlock Missions · 成长任务送神将">](#growth-task) | [Hero Unlock Missions](#growth-task)<br>[成长任务送神将](#growth-task) | 16:9 |
+| [<img src="../previews/leaderboard-podium.webp" width="160" alt="Leaderboard Podiums · 排行榜三甲">](#leaderboard-podium) | [Leaderboard Podiums](#leaderboard-podium)<br>[排行榜三甲](#leaderboard-podium) | 16:9 |
+| [<img src="../previews/lucky-wheel.webp" width="160" alt="Lucky Prize Wheel · 欢乐转盘">](#lucky-wheel) | [Lucky Prize Wheel](#lucky-wheel)<br>[欢乐转盘](#lucky-wheel) | 16:9 |
+| [<img src="../previews/event-banner-wish.webp" width="160" alt="Festival Wish Event · 节日祈愿活动">](#event-banner-wish) | [Festival Wish Event](#event-banner-wish)<br>[节日祈愿活动](#event-banner-wish) | 16:9 |
+| [<img src="../previews/seven-day-celebration.webp" width="160" alt="Celebration Login Rewards · 庆典七日签到">](#seven-day-celebration) | [Celebration Login Rewards](#seven-day-celebration)<br>[庆典七日签到](#seven-day-celebration) | 16:9 |
 
 <a name="reward-ribbon"></a>
 ## Reward Reveal Banner · 恭喜获得横幅

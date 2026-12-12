@@ -2,24 +2,24 @@
 
 # Settings & dialogs · 系统与弹窗
 
-Click a thumbnail to enlarge it. Each **View this template** link opens the matching Mochu AI page. Preview and copy without signing in. Select **使用模板** to sign in and load the original Chinese prompt. Paste any translation or edits into the editor.
+Click a thumbnail in the index to jump to the prompt. Click the image there for a larger view. Each **View this template** link opens the matching Mochu AI page. Preview and copy without signing in. Select **使用模板** to sign in and load the original Chinese prompt. Paste any translation or edits into the editor.
 
-点击缩略图可看大图。每条下方的「在魔触查看此模板」直达详情页，免登录即可预览、复制。点「使用模板」时再登录，编辑器会载入中文原文。英文版或改写稿请自行粘贴。
+点击目录缩略图可跳到对应提示词，再点示例图查看大图。每条下方的「在魔触查看此模板」直达详情页，免登录即可预览、复制。点「使用模板」时再登录，编辑器会载入中文原文。英文版或改写稿请自行粘贴。
 
 <a name="templates"></a>
 
-| Template | 模板 | Ratio |
-| --- | --- | --- |
-| [Hero Shooter Career Overview](#career-profile-pc) | [生涯数据页](#career-profile-pc) | 16:9 |
-| [Tiny Adventurer Profile](#player-info-3d) | [角色信息页](#player-info-3d) | 16:9 |
-| [Dress-Up Game Profile Card](#player-card-anime) | [个人名片](#player-card-anime) | 16:9 |
-| [Scroll-Style Mailbox](#mailbox-scroll) | [邮件](#mailbox-scroll) | 16:9 |
-| [Cartoon Fantasy Mailbox](#mailbox-cartoon) | [卡通邮件](#mailbox-cartoon) | 16:9 |
-| [Survival Character Sheet](#character-sheet-real) | [写实角色信息](#character-sheet-real) | 16:9 |
-| [Party Game Graphics Settings](#settings-party) | [画质设置](#settings-party) | 16:9 |
-| [Tactical Game Settings](#settings-tactical) | [战术游戏设置](#settings-tactical) | 16:9 |
-| [Curved Pause Menu](#pause-arc-menu) | [弧形暂停菜单](#pause-arc-menu) | 16:9 |
-| [Chapter Pause Screen](#pause-chapter) | [章节暂停](#pause-chapter) | 16:9 |
+| Preview · 预览 | Template · 模板 | Ratio |
+| :---: | --- | :---: |
+| [<img src="../previews/career-profile-pc.webp" width="160" alt="Hero Shooter Career Overview · 生涯数据页">](#career-profile-pc) | [Hero Shooter Career Overview](#career-profile-pc)<br>[生涯数据页](#career-profile-pc) | 16:9 |
+| [<img src="../previews/player-info-3d.webp" width="160" alt="Tiny Adventurer Profile · 角色信息页">](#player-info-3d) | [Tiny Adventurer Profile](#player-info-3d)<br>[角色信息页](#player-info-3d) | 16:9 |
+| [<img src="../previews/player-card-anime.webp" width="160" alt="Dress-Up Game Profile Card · 个人名片">](#player-card-anime) | [Dress-Up Game Profile Card](#player-card-anime)<br>[个人名片](#player-card-anime) | 16:9 |
+| [<img src="../previews/mailbox-scroll.webp" width="160" alt="Scroll-Style Mailbox · 邮件">](#mailbox-scroll) | [Scroll-Style Mailbox](#mailbox-scroll)<br>[邮件](#mailbox-scroll) | 16:9 |
+| [<img src="../previews/mailbox-cartoon.webp" width="160" alt="Cartoon Fantasy Mailbox · 卡通邮件">](#mailbox-cartoon) | [Cartoon Fantasy Mailbox](#mailbox-cartoon)<br>[卡通邮件](#mailbox-cartoon) | 16:9 |
+| [<img src="../previews/character-sheet-real.webp" width="160" alt="Survival Character Sheet · 写实角色信息">](#character-sheet-real) | [Survival Character Sheet](#character-sheet-real)<br>[写实角色信息](#character-sheet-real) | 16:9 |
+| [<img src="../previews/settings-party.webp" width="160" alt="Party Game Graphics Settings · 画质设置">](#settings-party) | [Party Game Graphics Settings](#settings-party)<br>[画质设置](#settings-party) | 16:9 |
+| [<img src="../previews/settings-tactical.webp" width="160" alt="Tactical Game Settings · 战术游戏设置">](#settings-tactical) | [Tactical Game Settings](#settings-tactical)<br>[战术游戏设置](#settings-tactical) | 16:9 |
+| [<img src="../previews/pause-arc-menu.webp" width="160" alt="Curved Pause Menu · 弧形暂停菜单">](#pause-arc-menu) | [Curved Pause Menu](#pause-arc-menu)<br>[弧形暂停菜单](#pause-arc-menu) | 16:9 |
+| [<img src="../previews/pause-chapter.webp" width="160" alt="Chapter Pause Screen · 章节暂停">](#pause-chapter) | [Chapter Pause Screen](#pause-chapter)<br>[章节暂停](#pause-chapter) | 16:9 |
 
 <a name="career-profile-pc"></a>
 ## Hero Shooter Career Overview · 生涯数据页

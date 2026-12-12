@@ -2,26 +2,26 @@
 
 # Visual effects · 特效素材
 
-Click a thumbnail to enlarge it. Each **View this template** link opens the matching Mochu AI page. Preview and copy without signing in. Select **使用模板** to sign in and load the original Chinese prompt. Paste any translation or edits into the editor.
+Click a thumbnail in the index to jump to the prompt. Click the image there for a larger view. Each **View this template** link opens the matching Mochu AI page. Preview and copy without signing in. Select **使用模板** to sign in and load the original Chinese prompt. Paste any translation or edits into the editor.
 
-点击缩略图可看大图。每条下方的「在魔触查看此模板」直达详情页，免登录即可预览、复制。点「使用模板」时再登录，编辑器会载入中文原文。英文版或改写稿请自行粘贴。
+点击目录缩略图可跳到对应提示词，再点示例图查看大图。每条下方的「在魔触查看此模板」直达详情页，免登录即可预览、复制。点「使用模板」时再登录，编辑器会载入中文原文。英文版或改写稿请自行粘贴。
 
 [Mochu guide · Remove a dark background / 抠出半透明特效](https://www.mochu.art/guides/vfx-matting.html)
 
 <a name="templates"></a>
 
-| Template | 模板 | Ratio |
-| --- | --- | --- |
-| [Hit Sparks and Slash Arcs](#vfx-hit-impacts) | [打击特效](#vfx-hit-impacts) | 16:9 |
-| [Explosion Sprite Sequences](#vfx-explosion-frames) | [爆炸序列帧](#vfx-explosion-frames) | 16:9 |
-| [Eight Magic Circles](#vfx-magic-circles) | [魔法阵](#vfx-magic-circles) | 16:9 |
-| [Elemental Spell Bursts](#vfx-elements) | [元素爆发特效](#vfx-elements) | 16:9 |
-| [Buff Auras and Shields](#vfx-buff-auras) | [增益光环](#vfx-buff-auras) | 16:9 |
-| [Projectile Trails](#vfx-projectiles) | [弹道投射物](#vfx-projectiles) | 16:9 |
-| [Pickups and Rewards](#vfx-pickups) | [拾取与奖励闪光](#vfx-pickups) | 16:9 |
-| [UI Glow Overlays](#vfx-ui-shine) | [UI 光效](#vfx-ui-shine) | 16:9 |
-| [Smoke, Dust and Speed Lines](#vfx-smoke-dust) | [烟尘与气流](#vfx-smoke-dust) | 16:9 |
-| [Healing and Teleport Effects](#vfx-heal-portal) | [治疗与传送门](#vfx-heal-portal) | 16:9 |
+| Preview · 预览 | Template · 模板 | Ratio |
+| :---: | --- | :---: |
+| [<img src="../previews/vfx-hit-impacts.webp" width="160" alt="Hit Sparks and Slash Arcs · 打击特效">](#vfx-hit-impacts) | [Hit Sparks and Slash Arcs](#vfx-hit-impacts)<br>[打击特效](#vfx-hit-impacts) | 16:9 |
+| [<img src="../previews/vfx-explosion-frames.webp" width="160" alt="Explosion Sprite Sequences · 爆炸序列帧">](#vfx-explosion-frames) | [Explosion Sprite Sequences](#vfx-explosion-frames)<br>[爆炸序列帧](#vfx-explosion-frames) | 16:9 |
+| [<img src="../previews/vfx-magic-circles.webp" width="160" alt="Eight Magic Circles · 魔法阵">](#vfx-magic-circles) | [Eight Magic Circles](#vfx-magic-circles)<br>[魔法阵](#vfx-magic-circles) | 16:9 |
+| [<img src="../previews/vfx-elements.webp" width="160" alt="Elemental Spell Bursts · 元素爆发特效">](#vfx-elements) | [Elemental Spell Bursts](#vfx-elements)<br>[元素爆发特效](#vfx-elements) | 16:9 |
+| [<img src="../previews/vfx-buff-auras.webp" width="160" alt="Buff Auras and Shields · 增益光环">](#vfx-buff-auras) | [Buff Auras and Shields](#vfx-buff-auras)<br>[增益光环](#vfx-buff-auras) | 16:9 |
+| [<img src="../previews/vfx-projectiles.webp" width="160" alt="Projectile Trails · 弹道投射物">](#vfx-projectiles) | [Projectile Trails](#vfx-projectiles)<br>[弹道投射物](#vfx-projectiles) | 16:9 |
+| [<img src="../previews/vfx-pickups.webp" width="160" alt="Pickups and Rewards · 拾取与奖励闪光">](#vfx-pickups) | [Pickups and Rewards](#vfx-pickups)<br>[拾取与奖励闪光](#vfx-pickups) | 16:9 |
+| [<img src="../previews/vfx-ui-shine.webp" width="160" alt="UI Glow Overlays · UI 光效">](#vfx-ui-shine) | [UI Glow Overlays](#vfx-ui-shine)<br>[UI 光效](#vfx-ui-shine) | 16:9 |
+| [<img src="../previews/vfx-smoke-dust.webp" width="160" alt="Smoke, Dust and Speed Lines · 烟尘与气流">](#vfx-smoke-dust) | [Smoke, Dust and Speed Lines](#vfx-smoke-dust)<br>[烟尘与气流](#vfx-smoke-dust) | 16:9 |
+| [<img src="../previews/vfx-heal-portal.webp" width="160" alt="Healing and Teleport Effects · 治疗与传送门">](#vfx-heal-portal) | [Healing and Teleport Effects](#vfx-heal-portal)<br>[治疗与传送门](#vfx-heal-portal) | 16:9 |
 
 <a name="vfx-hit-impacts"></a>
 ## Hit Sparks and Slash Arcs · 打击特效

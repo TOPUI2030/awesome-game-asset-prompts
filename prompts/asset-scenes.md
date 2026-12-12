@@ -2,24 +2,24 @@
 
 # Environments & tiles · 场景与地块
 
-Click a thumbnail to enlarge it. Each **View this template** link opens the matching Mochu AI page. Preview and copy without signing in. Select **使用模板** to sign in and load the original Chinese prompt. Paste any translation or edits into the editor.
+Click a thumbnail in the index to jump to the prompt. Click the image there for a larger view. Each **View this template** link opens the matching Mochu AI page. Preview and copy without signing in. Select **使用模板** to sign in and load the original Chinese prompt. Paste any translation or edits into the editor.
 
-点击缩略图可看大图。每条下方的「在魔触查看此模板」直达详情页，免登录即可预览、复制。点「使用模板」时再登录，编辑器会载入中文原文。英文版或改写稿请自行粘贴。
+点击目录缩略图可跳到对应提示词，再点示例图查看大图。每条下方的「在魔触查看此模板」直达详情页，免登录即可预览、复制。点「使用模板」时再登录，编辑器会载入中文原文。英文版或改写稿请自行粘贴。
 
 <a name="templates"></a>
 
-| Template | 模板 | Ratio |
-| --- | --- | --- |
-| [Town Building Upgrades](#scene-town-buildings) | [城镇建筑升级](#scene-town-buildings) | 16:9 |
-| [Side-Scrolling Forest Stage](#scene-sidescroll-stage) | [横版关卡背景](#scene-sidescroll-stage) | 16:9 |
-| [Six Eras of Battlefields](#scene-age-stages) | [时代战场 6 连](#scene-age-stages) | 16:9 |
-| [Top-Down Terrain Tiles](#scene-terrain-tiles) | [俯视地形瓦片](#scene-terrain-tiles) | 16:9 |
-| [Forest Village Map](#scene-village-map) | [俯视森林村庄](#scene-village-map) | 16:9 |
-| [Seasonal Nature Props](#scene-nature-props) | [自然场景小物件](#scene-nature-props) | 16:9 |
-| [Side-View Fortresses](#scene-fortress-sides) | [侧视要塞与城门](#scene-fortress-sides) | 16:9 |
-| [Platformer Level Tiles](#scene-platform-tiles) | [横版平台地块](#scene-platform-tiles) | 16:9 |
-| [Low-Poly Floating Island](#scene-lowpoly-island) | [3D 低模海岛](#scene-lowpoly-island) | 16:9 |
-| [Low-Poly Cat Village](#scene-lowpoly-village) | [3D 低模主题村庄](#scene-lowpoly-village) | 16:9 |
+| Preview · 预览 | Template · 模板 | Ratio |
+| :---: | --- | :---: |
+| [<img src="../previews/scene-town-buildings.webp" width="160" alt="Town Building Upgrades · 城镇建筑升级">](#scene-town-buildings) | [Town Building Upgrades](#scene-town-buildings)<br>[城镇建筑升级](#scene-town-buildings) | 16:9 |
+| [<img src="../previews/scene-sidescroll-stage.webp" width="160" alt="Side-Scrolling Forest Stage · 横版关卡背景">](#scene-sidescroll-stage) | [Side-Scrolling Forest Stage](#scene-sidescroll-stage)<br>[横版关卡背景](#scene-sidescroll-stage) | 16:9 |
+| [<img src="../previews/scene-age-stages.webp" width="160" alt="Six Eras of Battlefields · 时代战场 6 连">](#scene-age-stages) | [Six Eras of Battlefields](#scene-age-stages)<br>[时代战场 6 连](#scene-age-stages) | 16:9 |
+| [<img src="../previews/scene-terrain-tiles.webp" width="160" alt="Top-Down Terrain Tiles · 俯视地形瓦片">](#scene-terrain-tiles) | [Top-Down Terrain Tiles](#scene-terrain-tiles)<br>[俯视地形瓦片](#scene-terrain-tiles) | 16:9 |
+| [<img src="../previews/scene-village-map.webp" width="160" alt="Forest Village Map · 俯视森林村庄">](#scene-village-map) | [Forest Village Map](#scene-village-map)<br>[俯视森林村庄](#scene-village-map) | 16:9 |
+| [<img src="../previews/scene-nature-props.webp" width="160" alt="Seasonal Nature Props · 自然场景小物件">](#scene-nature-props) | [Seasonal Nature Props](#scene-nature-props)<br>[自然场景小物件](#scene-nature-props) | 16:9 |
+| [<img src="../previews/scene-fortress-sides.webp" width="160" alt="Side-View Fortresses · 侧视要塞与城门">](#scene-fortress-sides) | [Side-View Fortresses](#scene-fortress-sides)<br>[侧视要塞与城门](#scene-fortress-sides) | 16:9 |
+| [<img src="../previews/scene-platform-tiles.webp" width="160" alt="Platformer Level Tiles · 横版平台地块">](#scene-platform-tiles) | [Platformer Level Tiles](#scene-platform-tiles)<br>[横版平台地块](#scene-platform-tiles) | 16:9 |
+| [<img src="../previews/scene-lowpoly-island.webp" width="160" alt="Low-Poly Floating Island · 3D 低模海岛">](#scene-lowpoly-island) | [Low-Poly Floating Island](#scene-lowpoly-island)<br>[3D 低模海岛](#scene-lowpoly-island) | 16:9 |
+| [<img src="../previews/scene-lowpoly-village.webp" width="160" alt="Low-Poly Cat Village · 3D 低模主题村庄">](#scene-lowpoly-village) | [Low-Poly Cat Village](#scene-lowpoly-village)<br>[3D 低模主题村庄](#scene-lowpoly-village) | 16:9 |
 
 <a name="scene-town-buildings"></a>
 ## Town Building Upgrades · 城镇建筑升级
